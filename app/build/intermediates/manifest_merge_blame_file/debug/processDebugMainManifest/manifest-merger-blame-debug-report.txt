@@ -1,0 +1,491 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.jubin.womensafety"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:5:5-67
+11-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:5:22-64
+12    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+12-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:6:5-79
+12-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:6:22-76
+13    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+13-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:7:5-81
+13-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:7:22-78
+14    <uses-permission android:name="android.permission.SEND_SMS" />
+14-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:8:5-67
+14-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:8:22-64
+15    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+15-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:9:5-77
+15-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:9:22-74
+16
+17    <!-- Include required permissions for Google Maps API to run. -->
+18    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+18-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8138db78dfad8a101244ee0860f9006f\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:23:5-79
+18-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8138db78dfad8a101244ee0860f9006f\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:23:22-76
+19
+20    <uses-feature
+20-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8138db78dfad8a101244ee0860f9006f\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:26:5-28:35
+21        android:glEsVersion="0x00020000"
+21-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8138db78dfad8a101244ee0860f9006f\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:27:9-41
+22        android:required="true" />
+22-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8138db78dfad8a101244ee0860f9006f\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:28:9-32
+23
+24    <queries>
+24-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8138db78dfad8a101244ee0860f9006f\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:30:5-34:15
+25
+26        <!-- Needs to be explicitly declared on Android R+ -->
+27        <package android:name="com.google.android.apps.maps" />
+27-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8138db78dfad8a101244ee0860f9006f\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:33:9-64
+27-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8138db78dfad8a101244ee0860f9006f\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:33:18-61
+28    </queries>
+29
+30    <uses-permission android:name="android.permission.WAKE_LOCK" /> <!-- Required by older versions of Google Play services to create IID tokens -->
+30-->[com.google.firebase:firebase-messaging:23.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\cdaa56955f4bf7376fd4d738bfbf7bdd\transformed\jetified-firebase-messaging-23.4.0\AndroidManifest.xml:24:5-68
+30-->[com.google.firebase:firebase-messaging:23.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\cdaa56955f4bf7376fd4d738bfbf7bdd\transformed\jetified-firebase-messaging-23.4.0\AndroidManifest.xml:24:22-65
+31    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+31-->[com.google.firebase:firebase-messaging:23.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\cdaa56955f4bf7376fd4d738bfbf7bdd\transformed\jetified-firebase-messaging-23.4.0\AndroidManifest.xml:26:5-82
+31-->[com.google.firebase:firebase-messaging:23.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\cdaa56955f4bf7376fd4d738bfbf7bdd\transformed\jetified-firebase-messaging-23.4.0\AndroidManifest.xml:26:22-79
+32
+33    <permission
+33-->[androidx.core:core:1.12.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\500f284d8f4b7556b26d65376f7a3763\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+34        android:name="com.jubin.womensafety.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+34-->[androidx.core:core:1.12.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\500f284d8f4b7556b26d65376f7a3763\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+35        android:protectionLevel="signature" />
+35-->[androidx.core:core:1.12.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\500f284d8f4b7556b26d65376f7a3763\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+36
+37    <uses-permission android:name="com.jubin.womensafety.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+37-->[androidx.core:core:1.12.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\500f284d8f4b7556b26d65376f7a3763\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+37-->[androidx.core:core:1.12.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\500f284d8f4b7556b26d65376f7a3763\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+38
+39    <application
+39-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:11:5-43:19
+40        android:allowBackup="true"
+40-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:12:9-35
+41        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+41-->[androidx.core:core:1.12.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\500f284d8f4b7556b26d65376f7a3763\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+42        android:dataExtractionRules="@xml/data_extraction_rules"
+42-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:13:9-65
+43        android:debuggable="true"
+44        android:extractNativeLibs="false"
+45        android:fullBackupContent="@xml/backup_rules"
+45-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:14:9-54
+46        android:icon="@mipmap/ic_launcher"
+46-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:15:9-43
+47        android:label="@string/app_name"
+47-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:16:9-41
+48        android:roundIcon="@mipmap/ic_launcher_round"
+48-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:17:9-54
+49        android:supportsRtl="true"
+49-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:18:9-35
+50        android:theme="@style/Theme.WomenSafety" >
+50-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:19:9-49
+51        <meta-data
+51-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:22:9-24:71
+52            android:name="com.google.android.geo.API_KEY"
+52-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:23:13-58
+53            android:value="AIzaSyCpLG6uDSW2W882_jjoX_nDgM-1mAfiYe8" />
+53-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:24:13-68
+54
+55        <activity
+55-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:26:9-34:20
+56            android:name="com.jubin.womensafety.MainActivity"
+56-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:27:13-41
+57            android:exported="true"
+57-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:28:13-36
+58            android:theme="@style/Theme.WomenSafety" >
+58-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:29:13-53
+59            <intent-filter>
+59-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:30:13-33:29
+60                <action android:name="android.intent.action.MAIN" />
+60-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:31:17-69
+60-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:31:25-66
+61
+62                <category android:name="android.intent.category.LAUNCHER" />
+62-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:32:17-77
+62-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:32:27-74
+63            </intent-filter>
+64        </activity>
+65
+66        <service
+66-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:36:9-42:19
+67            android:name="com.jubin.womensafety.service.MyFirebaseMessagingService"
+67-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:37:13-63
+68            android:exported="false" >
+68-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:38:13-37
+69            <intent-filter>
+69-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:39:13-41:29
+70                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+70-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:40:17-78
+70-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:40:25-75
+71            </intent-filter>
+72        </service>
+73        <!-- Needs to be explicitly declared on P+ -->
+74        <uses-library
+74-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8138db78dfad8a101244ee0860f9006f\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:39:9-41:40
+75            android:name="org.apache.http.legacy"
+75-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8138db78dfad8a101244ee0860f9006f\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:40:13-50
+76            android:required="false" />
+76-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8138db78dfad8a101244ee0860f9006f\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:41:13-37
+77
+78        <service
+78-->[com.google.firebase:firebase-database-ktx:20.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\c535e6edb8af3eeca4a3cbc1cb798726\transformed\jetified-firebase-database-ktx-20.3.0\AndroidManifest.xml:9:9-15:19
+79            android:name="com.google.firebase.components.ComponentDiscoveryService"
+79-->[com.google.firebase:firebase-database-ktx:20.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\c535e6edb8af3eeca4a3cbc1cb798726\transformed\jetified-firebase-database-ktx-20.3.0\AndroidManifest.xml:10:13-84
+80            android:directBootAware="true"
+80-->[com.google.firebase:firebase-common:20.4.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\0f38443ecfc06fed38c215e5c4066b40\transformed\jetified-firebase-common-20.4.2\AndroidManifest.xml:32:13-43
+81            android:exported="false" >
+81-->[com.google.firebase:firebase-database-ktx:20.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\c535e6edb8af3eeca4a3cbc1cb798726\transformed\jetified-firebase-database-ktx-20.3.0\AndroidManifest.xml:11:13-37
+82            <meta-data
+82-->[com.google.firebase:firebase-database-ktx:20.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\c535e6edb8af3eeca4a3cbc1cb798726\transformed\jetified-firebase-database-ktx-20.3.0\AndroidManifest.xml:12:13-14:85
+83                android:name="com.google.firebase.components:com.google.firebase.database.ktx.FirebaseDatabaseLegacyRegistrar"
+83-->[com.google.firebase:firebase-database-ktx:20.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\c535e6edb8af3eeca4a3cbc1cb798726\transformed\jetified-firebase-database-ktx-20.3.0\AndroidManifest.xml:13:17-127
+84                android:value="com.google.firebase.components.ComponentRegistrar" />
+84-->[com.google.firebase:firebase-database-ktx:20.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\c535e6edb8af3eeca4a3cbc1cb798726\transformed\jetified-firebase-database-ktx-20.3.0\AndroidManifest.xml:14:17-82
+85            <meta-data
+85-->[com.google.firebase:firebase-database:20.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\afa5a185d7cc300eee224498c0c26b87\transformed\jetified-firebase-database-20.3.0\AndroidManifest.xml:29:13-31:85
+86                android:name="com.google.firebase.components:com.google.firebase.database.FirebaseDatabaseKtxRegistrar"
+86-->[com.google.firebase:firebase-database:20.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\afa5a185d7cc300eee224498c0c26b87\transformed\jetified-firebase-database-20.3.0\AndroidManifest.xml:30:17-120
+87                android:value="com.google.firebase.components.ComponentRegistrar" />
+87-->[com.google.firebase:firebase-database:20.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\afa5a185d7cc300eee224498c0c26b87\transformed\jetified-firebase-database-20.3.0\AndroidManifest.xml:31:17-82
+88            <meta-data
+88-->[com.google.firebase:firebase-database:20.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\afa5a185d7cc300eee224498c0c26b87\transformed\jetified-firebase-database-20.3.0\AndroidManifest.xml:32:13-34:85
+89                android:name="com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar"
+89-->[com.google.firebase:firebase-database:20.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\afa5a185d7cc300eee224498c0c26b87\transformed\jetified-firebase-database-20.3.0\AndroidManifest.xml:33:17-109
+90                android:value="com.google.firebase.components.ComponentRegistrar" />
+90-->[com.google.firebase:firebase-database:20.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\afa5a185d7cc300eee224498c0c26b87\transformed\jetified-firebase-database-20.3.0\AndroidManifest.xml:34:17-82
+91            <meta-data
+91-->[com.google.firebase:firebase-firestore-ktx:24.10.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\c3a7f594e806dd612ecd69b292d2bd09\transformed\jetified-firebase-firestore-ktx-24.10.0\AndroidManifest.xml:12:13-14:85
+92                android:name="com.google.firebase.components:com.google.firebase.firestore.ktx.FirebaseFirestoreLegacyRegistrar"
+92-->[com.google.firebase:firebase-firestore-ktx:24.10.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\c3a7f594e806dd612ecd69b292d2bd09\transformed\jetified-firebase-firestore-ktx-24.10.0\AndroidManifest.xml:13:17-129
+93                android:value="com.google.firebase.components.ComponentRegistrar" />
+93-->[com.google.firebase:firebase-firestore-ktx:24.10.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\c3a7f594e806dd612ecd69b292d2bd09\transformed\jetified-firebase-firestore-ktx-24.10.0\AndroidManifest.xml:14:17-82
+94            <meta-data
+94-->[com.google.firebase:firebase-firestore:24.10.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\64f6152cdb798b440b4d2a92878267fd\transformed\jetified-firebase-firestore-24.10.0\AndroidManifest.xml:17:13-19:85
+95                android:name="com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar"
+95-->[com.google.firebase:firebase-firestore:24.10.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\64f6152cdb798b440b4d2a92878267fd\transformed\jetified-firebase-firestore-24.10.0\AndroidManifest.xml:18:17-122
+96                android:value="com.google.firebase.components.ComponentRegistrar" />
+96-->[com.google.firebase:firebase-firestore:24.10.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\64f6152cdb798b440b4d2a92878267fd\transformed\jetified-firebase-firestore-24.10.0\AndroidManifest.xml:19:17-82
+97            <meta-data
+97-->[com.google.firebase:firebase-firestore:24.10.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\64f6152cdb798b440b4d2a92878267fd\transformed\jetified-firebase-firestore-24.10.0\AndroidManifest.xml:20:13-22:85
+98                android:name="com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar"
+98-->[com.google.firebase:firebase-firestore:24.10.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\64f6152cdb798b440b4d2a92878267fd\transformed\jetified-firebase-firestore-24.10.0\AndroidManifest.xml:21:17-111
+99                android:value="com.google.firebase.components.ComponentRegistrar" />
+99-->[com.google.firebase:firebase-firestore:24.10.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\64f6152cdb798b440b4d2a92878267fd\transformed\jetified-firebase-firestore-24.10.0\AndroidManifest.xml:22:17-82
+100            <meta-data
+100-->[com.google.firebase:firebase-messaging-ktx:23.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\696622897a303aa09e1af6d8850254bc\transformed\jetified-firebase-messaging-ktx-23.4.0\AndroidManifest.xml:26:13-28:85
+101                android:name="com.google.firebase.components:com.google.firebase.messaging.ktx.FirebaseMessagingLegacyRegistrar"
+101-->[com.google.firebase:firebase-messaging-ktx:23.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\696622897a303aa09e1af6d8850254bc\transformed\jetified-firebase-messaging-ktx-23.4.0\AndroidManifest.xml:27:17-129
+102                android:value="com.google.firebase.components.ComponentRegistrar" />
+102-->[com.google.firebase:firebase-messaging-ktx:23.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\696622897a303aa09e1af6d8850254bc\transformed\jetified-firebase-messaging-ktx-23.4.0\AndroidManifest.xml:28:17-82
+103            <meta-data
+103-->[com.google.firebase:firebase-messaging:23.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\cdaa56955f4bf7376fd4d738bfbf7bdd\transformed\jetified-firebase-messaging-23.4.0\AndroidManifest.xml:57:13-59:85
+104                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+104-->[com.google.firebase:firebase-messaging:23.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\cdaa56955f4bf7376fd4d738bfbf7bdd\transformed\jetified-firebase-messaging-23.4.0\AndroidManifest.xml:58:17-122
+105                android:value="com.google.firebase.components.ComponentRegistrar" />
+105-->[com.google.firebase:firebase-messaging:23.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\cdaa56955f4bf7376fd4d738bfbf7bdd\transformed\jetified-firebase-messaging-23.4.0\AndroidManifest.xml:59:17-82
+106            <meta-data
+106-->[com.google.firebase:firebase-messaging:23.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\cdaa56955f4bf7376fd4d738bfbf7bdd\transformed\jetified-firebase-messaging-23.4.0\AndroidManifest.xml:60:13-62:85
+107                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+107-->[com.google.firebase:firebase-messaging:23.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\cdaa56955f4bf7376fd4d738bfbf7bdd\transformed\jetified-firebase-messaging-23.4.0\AndroidManifest.xml:61:17-119
+108                android:value="com.google.firebase.components.ComponentRegistrar" />
+108-->[com.google.firebase:firebase-messaging:23.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\cdaa56955f4bf7376fd4d738bfbf7bdd\transformed\jetified-firebase-messaging-23.4.0\AndroidManifest.xml:62:17-82
+109            <meta-data
+109-->[com.google.firebase:firebase-auth-ktx:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e81e31788f46f4eaff6285d207b66f77\transformed\jetified-firebase-auth-ktx-22.3.0\AndroidManifest.xml:11:13-13:85
+110                android:name="com.google.firebase.components:com.google.firebase.auth.ktx.FirebaseAuthLegacyRegistrar"
+110-->[com.google.firebase:firebase-auth-ktx:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e81e31788f46f4eaff6285d207b66f77\transformed\jetified-firebase-auth-ktx-22.3.0\AndroidManifest.xml:12:17-119
+111                android:value="com.google.firebase.components.ComponentRegistrar" />
+111-->[com.google.firebase:firebase-auth-ktx:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e81e31788f46f4eaff6285d207b66f77\transformed\jetified-firebase-auth-ktx-22.3.0\AndroidManifest.xml:13:17-82
+112            <meta-data
+112-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:69:13-71:85
+113                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+113-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:70:17-109
+114                android:value="com.google.firebase.components.ComponentRegistrar" />
+114-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:71:17-82
+115            <meta-data
+115-->[com.google.firebase:firebase-installations:17.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\d174e13689d25b736eb7e37b79210c71\transformed\jetified-firebase-installations-17.2.0\AndroidManifest.xml:15:13-17:85
+116                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+116-->[com.google.firebase:firebase-installations:17.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\d174e13689d25b736eb7e37b79210c71\transformed\jetified-firebase-installations-17.2.0\AndroidManifest.xml:16:17-130
+117                android:value="com.google.firebase.components.ComponentRegistrar" />
+117-->[com.google.firebase:firebase-installations:17.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\d174e13689d25b736eb7e37b79210c71\transformed\jetified-firebase-installations-17.2.0\AndroidManifest.xml:17:17-82
+118            <meta-data
+118-->[com.google.firebase:firebase-installations:17.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\d174e13689d25b736eb7e37b79210c71\transformed\jetified-firebase-installations-17.2.0\AndroidManifest.xml:18:13-20:85
+119                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+119-->[com.google.firebase:firebase-installations:17.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\d174e13689d25b736eb7e37b79210c71\transformed\jetified-firebase-installations-17.2.0\AndroidManifest.xml:19:17-127
+120                android:value="com.google.firebase.components.ComponentRegistrar" />
+120-->[com.google.firebase:firebase-installations:17.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\d174e13689d25b736eb7e37b79210c71\transformed\jetified-firebase-installations-17.2.0\AndroidManifest.xml:20:17-82
+121            <meta-data
+121-->[com.google.firebase:firebase-common-ktx:20.4.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\a92b134082bd2d8ac7c907ff4bf186af\transformed\jetified-firebase-common-ktx-20.4.2\AndroidManifest.xml:12:13-14:85
+122                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+122-->[com.google.firebase:firebase-common-ktx:20.4.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\a92b134082bd2d8ac7c907ff4bf186af\transformed\jetified-firebase-common-ktx-20.4.2\AndroidManifest.xml:13:17-116
+123                android:value="com.google.firebase.components.ComponentRegistrar" />
+123-->[com.google.firebase:firebase-common-ktx:20.4.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\a92b134082bd2d8ac7c907ff4bf186af\transformed\jetified-firebase-common-ktx-20.4.2\AndroidManifest.xml:14:17-82
+124            <meta-data
+124-->[com.google.firebase:firebase-common:20.4.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\0f38443ecfc06fed38c215e5c4066b40\transformed\jetified-firebase-common-20.4.2\AndroidManifest.xml:35:13-37:85
+125                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+125-->[com.google.firebase:firebase-common:20.4.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\0f38443ecfc06fed38c215e5c4066b40\transformed\jetified-firebase-common-20.4.2\AndroidManifest.xml:36:17-109
+126                android:value="com.google.firebase.components.ComponentRegistrar" />
+126-->[com.google.firebase:firebase-common:20.4.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\0f38443ecfc06fed38c215e5c4066b40\transformed\jetified-firebase-common-20.4.2\AndroidManifest.xml:37:17-82
+127            <meta-data
+127-->[com.google.firebase:firebase-datatransport:18.1.7] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\ec1215cc9472e500732e46ac47fe6754\transformed\jetified-firebase-datatransport-18.1.7\AndroidManifest.xml:27:13-29:85
+128                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+128-->[com.google.firebase:firebase-datatransport:18.1.7] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\ec1215cc9472e500732e46ac47fe6754\transformed\jetified-firebase-datatransport-18.1.7\AndroidManifest.xml:28:17-115
+129                android:value="com.google.firebase.components.ComponentRegistrar" />
+129-->[com.google.firebase:firebase-datatransport:18.1.7] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\ec1215cc9472e500732e46ac47fe6754\transformed\jetified-firebase-datatransport-18.1.7\AndroidManifest.xml:29:17-82
+130        </service>
+131
+132        <receiver
+132-->[com.google.firebase:firebase-messaging:23.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\cdaa56955f4bf7376fd4d738bfbf7bdd\transformed\jetified-firebase-messaging-23.4.0\AndroidManifest.xml:29:9-40:20
+133            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+133-->[com.google.firebase:firebase-messaging:23.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\cdaa56955f4bf7376fd4d738bfbf7bdd\transformed\jetified-firebase-messaging-23.4.0\AndroidManifest.xml:30:13-78
+134            android:exported="true"
+134-->[com.google.firebase:firebase-messaging:23.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\cdaa56955f4bf7376fd4d738bfbf7bdd\transformed\jetified-firebase-messaging-23.4.0\AndroidManifest.xml:31:13-36
+135            android:permission="com.google.android.c2dm.permission.SEND" >
+135-->[com.google.firebase:firebase-messaging:23.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\cdaa56955f4bf7376fd4d738bfbf7bdd\transformed\jetified-firebase-messaging-23.4.0\AndroidManifest.xml:32:13-73
+136            <intent-filter>
+136-->[com.google.firebase:firebase-messaging:23.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\cdaa56955f4bf7376fd4d738bfbf7bdd\transformed\jetified-firebase-messaging-23.4.0\AndroidManifest.xml:33:13-35:29
+137                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+137-->[com.google.firebase:firebase-messaging:23.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\cdaa56955f4bf7376fd4d738bfbf7bdd\transformed\jetified-firebase-messaging-23.4.0\AndroidManifest.xml:34:17-81
+137-->[com.google.firebase:firebase-messaging:23.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\cdaa56955f4bf7376fd4d738bfbf7bdd\transformed\jetified-firebase-messaging-23.4.0\AndroidManifest.xml:34:25-78
+138            </intent-filter>
+139
+140            <meta-data
+140-->[com.google.firebase:firebase-messaging:23.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\cdaa56955f4bf7376fd4d738bfbf7bdd\transformed\jetified-firebase-messaging-23.4.0\AndroidManifest.xml:37:13-39:40
+141                android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+141-->[com.google.firebase:firebase-messaging:23.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\cdaa56955f4bf7376fd4d738bfbf7bdd\transformed\jetified-firebase-messaging-23.4.0\AndroidManifest.xml:38:17-92
+142                android:value="true" />
+142-->[com.google.firebase:firebase-messaging:23.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\cdaa56955f4bf7376fd4d738bfbf7bdd\transformed\jetified-firebase-messaging-23.4.0\AndroidManifest.xml:39:17-37
+143        </receiver>
+144        <!--
+145             FirebaseMessagingService performs security checks at runtime,
+146             but set to not exported to explicitly avoid allowing another app to call it.
+147        -->
+148        <service
+148-->[com.google.firebase:firebase-messaging:23.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\cdaa56955f4bf7376fd4d738bfbf7bdd\transformed\jetified-firebase-messaging-23.4.0\AndroidManifest.xml:46:9-53:19
+149            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+149-->[com.google.firebase:firebase-messaging:23.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\cdaa56955f4bf7376fd4d738bfbf7bdd\transformed\jetified-firebase-messaging-23.4.0\AndroidManifest.xml:47:13-82
+150            android:directBootAware="true"
+150-->[com.google.firebase:firebase-messaging:23.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\cdaa56955f4bf7376fd4d738bfbf7bdd\transformed\jetified-firebase-messaging-23.4.0\AndroidManifest.xml:48:13-43
+151            android:exported="false" >
+151-->[com.google.firebase:firebase-messaging:23.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\cdaa56955f4bf7376fd4d738bfbf7bdd\transformed\jetified-firebase-messaging-23.4.0\AndroidManifest.xml:49:13-37
+152            <intent-filter android:priority="-500" >
+152-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:39:13-41:29
+153                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+153-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:40:17-78
+153-->C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:40:25-75
+154            </intent-filter>
+155        </service>
+156
+157        <activity
+157-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:29:9-46:20
+158            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+158-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:30:13-80
+159            android:excludeFromRecents="true"
+159-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:31:13-46
+160            android:exported="true"
+160-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:32:13-36
+161            android:launchMode="singleTask"
+161-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:33:13-44
+162            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+162-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:34:13-72
+163            <intent-filter>
+163-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:35:13-45:29
+164                <action android:name="android.intent.action.VIEW" />
+164-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:36:17-69
+164-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:36:25-66
+165
+166                <category android:name="android.intent.category.DEFAULT" />
+166-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:38:17-76
+166-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:38:27-73
+167                <category android:name="android.intent.category.BROWSABLE" />
+167-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:39:17-78
+167-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:39:27-75
+168
+169                <data
+169-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:41:17-44:51
+170                    android:host="firebase.auth"
+170-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:42:21-49
+171                    android:path="/"
+171-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:43:21-37
+172                    android:scheme="genericidp" />
+172-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:44:21-48
+173            </intent-filter>
+174        </activity>
+175        <activity
+175-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:47:9-64:20
+176            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+176-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:48:13-79
+177            android:excludeFromRecents="true"
+177-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:49:13-46
+178            android:exported="true"
+178-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:50:13-36
+179            android:launchMode="singleTask"
+179-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:51:13-44
+180            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+180-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:52:13-72
+181            <intent-filter>
+181-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:53:13-63:29
+182                <action android:name="android.intent.action.VIEW" />
+182-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:36:17-69
+182-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:36:25-66
+183
+184                <category android:name="android.intent.category.DEFAULT" />
+184-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:38:17-76
+184-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:38:27-73
+185                <category android:name="android.intent.category.BROWSABLE" />
+185-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:39:17-78
+185-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:39:27-75
+186
+187                <data
+187-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:41:17-44:51
+188                    android:host="firebase.auth"
+188-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:42:21-49
+189                    android:path="/"
+189-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:43:21-37
+190                    android:scheme="recaptcha" />
+190-->[com.google.firebase:firebase-auth:22.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\dc31662429e08bae328799aa00a0c66f\transformed\jetified-firebase-auth-22.3.0\AndroidManifest.xml:44:21-48
+191            </intent-filter>
+192        </activity>
+193        <activity
+193-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8b96c79f0fee54e8079de97fd642e695\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:20:9-22:45
+194            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+194-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8b96c79f0fee54e8079de97fd642e695\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:20:19-85
+195            android:exported="false"
+195-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8b96c79f0fee54e8079de97fd642e695\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:22:19-43
+196            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+196-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8b96c79f0fee54e8079de97fd642e695\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:21:19-78
+197        <activity
+197-->[androidx.compose.ui:ui-tooling-android:1.5.4] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\85bd254d0bc8f3931aba530f29814ee0\transformed\jetified-ui-tooling-release\AndroidManifest.xml:23:9-25:39
+198            android:name="androidx.compose.ui.tooling.PreviewActivity"
+198-->[androidx.compose.ui:ui-tooling-android:1.5.4] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\85bd254d0bc8f3931aba530f29814ee0\transformed\jetified-ui-tooling-release\AndroidManifest.xml:24:13-71
+199            android:exported="true" />
+199-->[androidx.compose.ui:ui-tooling-android:1.5.4] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\85bd254d0bc8f3931aba530f29814ee0\transformed\jetified-ui-tooling-release\AndroidManifest.xml:25:13-36
+200        <activity
+200-->[androidx.compose.ui:ui-test-manifest:1.5.4] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e8b45c5e8bfb60dcdcdbc5b5f64e4d62\transformed\jetified-ui-test-manifest-1.5.4\AndroidManifest.xml:23:9-25:39
+201            android:name="androidx.activity.ComponentActivity"
+201-->[androidx.compose.ui:ui-test-manifest:1.5.4] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e8b45c5e8bfb60dcdcdbc5b5f64e4d62\transformed\jetified-ui-test-manifest-1.5.4\AndroidManifest.xml:24:13-63
+202            android:exported="true" />
+202-->[androidx.compose.ui:ui-test-manifest:1.5.4] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e8b45c5e8bfb60dcdcdbc5b5f64e4d62\transformed\jetified-ui-test-manifest-1.5.4\AndroidManifest.xml:25:13-36
+203
+204        <provider
+204-->[androidx.emoji2:emoji2:1.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\58f54f9eb97d28da567c19d27a48a677\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:24:9-32:20
+205            android:name="androidx.startup.InitializationProvider"
+205-->[androidx.emoji2:emoji2:1.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\58f54f9eb97d28da567c19d27a48a677\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:25:13-67
+206            android:authorities="com.jubin.womensafety.androidx-startup"
+206-->[androidx.emoji2:emoji2:1.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\58f54f9eb97d28da567c19d27a48a677\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:26:13-68
+207            android:exported="false" >
+207-->[androidx.emoji2:emoji2:1.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\58f54f9eb97d28da567c19d27a48a677\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:27:13-37
+208            <meta-data
+208-->[androidx.emoji2:emoji2:1.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\58f54f9eb97d28da567c19d27a48a677\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+209                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+209-->[androidx.emoji2:emoji2:1.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\58f54f9eb97d28da567c19d27a48a677\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:30:17-75
+210                android:value="androidx.startup" />
+210-->[androidx.emoji2:emoji2:1.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\58f54f9eb97d28da567c19d27a48a677\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:31:17-49
+211            <meta-data
+211-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8faa609dfadb9484646657c862f1ff04\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+212                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+212-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8faa609dfadb9484646657c862f1ff04\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+213                android:value="androidx.startup" />
+213-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8faa609dfadb9484646657c862f1ff04\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+214            <meta-data
+214-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e2d884aa0161d3b412e47803ad9fa290\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+215                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+215-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e2d884aa0161d3b412e47803ad9fa290\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+216                android:value="androidx.startup" />
+216-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e2d884aa0161d3b412e47803ad9fa290\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+217        </provider>
+218        <provider
+218-->[com.google.firebase:firebase-common:20.4.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\0f38443ecfc06fed38c215e5c4066b40\transformed\jetified-firebase-common-20.4.2\AndroidManifest.xml:23:9-28:39
+219            android:name="com.google.firebase.provider.FirebaseInitProvider"
+219-->[com.google.firebase:firebase-common:20.4.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\0f38443ecfc06fed38c215e5c4066b40\transformed\jetified-firebase-common-20.4.2\AndroidManifest.xml:24:13-77
+220            android:authorities="com.jubin.womensafety.firebaseinitprovider"
+220-->[com.google.firebase:firebase-common:20.4.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\0f38443ecfc06fed38c215e5c4066b40\transformed\jetified-firebase-common-20.4.2\AndroidManifest.xml:25:13-72
+221            android:directBootAware="true"
+221-->[com.google.firebase:firebase-common:20.4.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\0f38443ecfc06fed38c215e5c4066b40\transformed\jetified-firebase-common-20.4.2\AndroidManifest.xml:26:13-43
+222            android:exported="false"
+222-->[com.google.firebase:firebase-common:20.4.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\0f38443ecfc06fed38c215e5c4066b40\transformed\jetified-firebase-common-20.4.2\AndroidManifest.xml:27:13-37
+223            android:initOrder="100" />
+223-->[com.google.firebase:firebase-common:20.4.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\0f38443ecfc06fed38c215e5c4066b40\transformed\jetified-firebase-common-20.4.2\AndroidManifest.xml:28:13-36
+224
+225        <meta-data
+225-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\f57900d3a10b2448c152e41faa1ac05e\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:21:9-23:69
+226            android:name="com.google.android.gms.version"
+226-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\f57900d3a10b2448c152e41faa1ac05e\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:22:13-58
+227            android:value="@integer/google_play_services_version" />
+227-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\f57900d3a10b2448c152e41faa1ac05e\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:23:13-66
+228
+229        <receiver
+229-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e2d884aa0161d3b412e47803ad9fa290\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+230            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+230-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e2d884aa0161d3b412e47803ad9fa290\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+231            android:directBootAware="false"
+231-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e2d884aa0161d3b412e47803ad9fa290\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+232            android:enabled="true"
+232-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e2d884aa0161d3b412e47803ad9fa290\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+233            android:exported="true"
+233-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e2d884aa0161d3b412e47803ad9fa290\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+234            android:permission="android.permission.DUMP" >
+234-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e2d884aa0161d3b412e47803ad9fa290\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+235            <intent-filter>
+235-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e2d884aa0161d3b412e47803ad9fa290\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+236                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+236-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e2d884aa0161d3b412e47803ad9fa290\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+236-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e2d884aa0161d3b412e47803ad9fa290\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+237            </intent-filter>
+238            <intent-filter>
+238-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e2d884aa0161d3b412e47803ad9fa290\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+239                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+239-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e2d884aa0161d3b412e47803ad9fa290\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+239-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e2d884aa0161d3b412e47803ad9fa290\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+240            </intent-filter>
+241            <intent-filter>
+241-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e2d884aa0161d3b412e47803ad9fa290\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+242                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+242-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e2d884aa0161d3b412e47803ad9fa290\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+242-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e2d884aa0161d3b412e47803ad9fa290\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+243            </intent-filter>
+244            <intent-filter>
+244-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e2d884aa0161d3b412e47803ad9fa290\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+245                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+245-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e2d884aa0161d3b412e47803ad9fa290\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+245-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e2d884aa0161d3b412e47803ad9fa290\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+246            </intent-filter>
+247        </receiver>
+248
+249        <service
+249-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\40a2aaccd9ae9286e2823ef579da9bcf\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:28:9-34:19
+250            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+250-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\40a2aaccd9ae9286e2823ef579da9bcf\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:29:13-103
+251            android:exported="false" >
+251-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\40a2aaccd9ae9286e2823ef579da9bcf\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:30:13-37
+252            <meta-data
+252-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\40a2aaccd9ae9286e2823ef579da9bcf\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:31:13-33:39
+253                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+253-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\40a2aaccd9ae9286e2823ef579da9bcf\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:32:17-94
+254                android:value="cct" />
+254-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\40a2aaccd9ae9286e2823ef579da9bcf\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:33:17-36
+255        </service>
+256        <service
+256-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\9750e175d591a18d04282b6aa73b1c74\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:26:9-30:19
+257            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+257-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\9750e175d591a18d04282b6aa73b1c74\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:27:13-117
+258            android:exported="false"
+258-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\9750e175d591a18d04282b6aa73b1c74\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:28:13-37
+259            android:permission="android.permission.BIND_JOB_SERVICE" >
+259-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\9750e175d591a18d04282b6aa73b1c74\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:29:13-69
+260        </service>
+261
+262        <receiver
+262-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\9750e175d591a18d04282b6aa73b1c74\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:32:9-34:40
+263            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+263-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\9750e175d591a18d04282b6aa73b1c74\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:33:13-132
+264            android:exported="false" />
+264-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\9750e175d591a18d04282b6aa73b1c74\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:34:13-37
+265    </application>
+266
+267</manifest>

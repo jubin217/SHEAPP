@@ -1,0 +1,75 @@
+==========================================================
+                SHE APP - PROJECT DOCUMENTATION
+==========================================================
+
+1. PROJECT OVERVIEW
+------------------
+SHE App is a professional-grade Women's Safety application built with modern Android development practices. It provides a community-driven safety network that allows users to trigger immediate emergency alerts, notify trusted contacts, and receive automatic warnings if someone nearby needs help.
+
+2. CORE FEATURES
+---------------
+A. Real-Time SOS System:
+   - A pulsing "SOS" button triggers a high-priority emergency protocol.
+   - Automatically sends an SMS with the user's live Google Maps location to all trusted contacts.
+   - Updates the user's profile with the emergency event count.
+
+B. Community Nearby Alerts:
+   - Automatic background listener that detects if another user within a 5km radius has triggered an SOS.
+   - Triggers a system notification even if the app is not actively being used.
+   - Tapping the notification automatically opens Google Maps for turn-by-next-turn navigation to the victim's location.
+
+C. Intelligent Safe-Zone Mapping:
+   - Interactive Google Map that auto-zooms to the user's high-accuracy location.
+   - Displays nearby "Safe Places" such as Police Stations, Churches, and Hostels with real-time distance calculations (in KM).
+   - Quick-access emergency helpline directory.
+
+D. Anxiety Support (Calming Bot):
+   - A built-in AI-powered chat interface designed to assist users feeling anxious or followed.
+   - Uses therapeutic text responses to help users stay calm while help arrives.
+
+E. Trusted Circle Management:
+   - Modern, card-based interface to manage emergency contacts.
+   - Uses Firestore Array Union/Remove operations for real-time synchronization across devices.
+
+3. TECHNICAL STACK (WHAT WE ARE USING)
+------------------------------------
+- UI Framework: Jetpack Compose (Modern declarative UI)
+- Design System: Material 3 (Advanced styling, gradients, and animations)
+- Backend: Firebase
+    - Firebase Auth: Secure email/password authentication and session management.
+    - Cloud Firestore: Real-time NoSQL database for user profiles and emergency logs.
+    - Snapshot Listeners: Used for instant UI updates when data changes in the cloud.
+- Maps & Location: 
+    - Google Maps SDK for Android: High-performance map rendering.
+    - FusedLocationProvider: Energy-efficient and high-accuracy GPS tracking.
+- Navigation: Compose Navigation (Single Activity Architecture).
+
+4. HOW IT WORKS (LOGIC & ALGORITHMS)
+-----------------------------------
+A. SOS Trigger Logic:
+   When SOS is pressed, the app executes three concurrent tasks:
+   1. Database Log: Adds a document to the 'active_emergencies' collection containing {UID, Lat, Lng, Timestamp}.
+   2. SMS Broadcast: Iterates through the local contact list and sends a pre-formatted SMS using the Android SmsManager system service.
+   3. Incrementer: Uses the atomic 'FieldValue.increment(1)' to update the 'emergencyTriggerCount' in the user document.
+
+B. Nearby Alert Algorithm (Proximity Logic):
+   The app uses a Proximity Detection Algorithm rather than a simple database query:
+   1. Every app instance listens to the 'active_emergencies' collection.
+   2. When a new emergency document is 'ADDED', the app calculates the distance between its own location and the target location using the "Haversine Formula" (implemented via Location.distanceBetween).
+   3. If Distance < 5000 meters, it creates a Notification Channel and triggers a high-priority heads-up alert.
+
+C. Foreground Intent Handling:
+   The app uses Intent Extras to pass GPS coordinates from a system notification directly into an external Google Maps navigation intent, enabling one-tap rescue.
+
+5. CODE ARCHITECTURE
+-------------------
+The project follows the MVVM (Model-View-ViewModel) architecture:
+- Model: 'User.kt' defines the data structure matching your Firestore schema exactly.
+- View: Jetpack Compose screens (HomeScreen, MapScreen, etc.) that react to state changes.
+- ViewModel: 
+    - 'AuthViewModel': Handles all login, signup, and real-time profile data synchronization.
+    - 'EmergencyViewModel': Encapsulates the SOS logic, SMS services, and nearby listener background tasks.
+
+==========================================================
+END OF DOCUMENTATION
+==========================================================
