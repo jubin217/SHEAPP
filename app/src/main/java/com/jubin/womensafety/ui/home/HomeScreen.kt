@@ -20,21 +20,30 @@ import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalLifecycleOwner
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.jubin.womensafety.ui.home.chat.CalmingBotDialog
+import com.jubin.womensafety.utils.CameraHelper
+import com.jubin.womensafety.viewmodel.AuthViewModel
 import com.jubin.womensafety.viewmodel.EmergencyViewModel
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun HomeScreen(viewModel: EmergencyViewModel = viewModel()) {
+fun HomeScreen(
+    viewModel: EmergencyViewModel = viewModel(),
+    authViewModel: AuthViewModel = viewModel()
+) {
     val context = LocalContext.current
+    val lifecycleOwner = LocalLifecycleOwner.current
     var showBot by remember { mutableStateOf(false) }
     val isEmergencyActive by viewModel.isEmergencyActive.collectAsState()
     
+    val cameraHelper = remember { CameraHelper(context) }
+
     val infiniteTransition = rememberInfiniteTransition(label = "pulse")
     val scale by infiniteTransition.animateFloat(
         initialValue = 1f,
@@ -88,7 +97,6 @@ fun HomeScreen(viewModel: EmergencyViewModel = viewModel()) {
         
         Spacer(modifier = Modifier.height(60.dp))
 
-        // SOS Button
         Box(contentAlignment = Alignment.Center) {
             if (isEmergencyActive) {
                 Box(
@@ -100,7 +108,11 @@ fun HomeScreen(viewModel: EmergencyViewModel = viewModel()) {
             }
             
             Surface(
-                onClick = { viewModel.triggerEmergency(context) },
+                onClick = { 
+                    viewModel.triggerEmergency(context)
+                    cameraHelper.takePhoto(lifecycleOwner)
+                    cameraHelper.startSilentRecording(lifecycleOwner)
+                },
                 modifier = Modifier
                     .size(200.dp * scale)
                     .shadow(20.dp, CircleShape, ambientColor = Color.Red, spotColor = Color.Red),
@@ -129,6 +141,7 @@ fun HomeScreen(viewModel: EmergencyViewModel = viewModel()) {
             ) {
                 Column(modifier = Modifier.padding(20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                     Text("Emergency Protocol Active", fontWeight = FontWeight.Bold, color = Color.Red)
+                    Text("Evidence is being recorded automatically.", fontSize = 12.sp, color = Color.Red.copy(alpha = 0.7f))
                     Spacer(modifier = Modifier.height(12.dp))
                     Button(
                         onClick = { viewModel.shareLocation(context) },
@@ -138,8 +151,11 @@ fun HomeScreen(viewModel: EmergencyViewModel = viewModel()) {
                         Text("Share Live Link")
                     }
                     Spacer(modifier = Modifier.height(8.dp))
-                    TextButton(onClick = { viewModel.deactivateEmergency() }) {
-                        Text("Cancel Emergency", color = Color.Gray)
+                    TextButton(onClick = { 
+                        viewModel.deactivateEmergency()
+                        cameraHelper.stopRecording()
+                    }) {
+                        Text("Cancel & Stop Recording", color = Color.Gray)
                     }
                 }
             }
@@ -147,7 +163,6 @@ fun HomeScreen(viewModel: EmergencyViewModel = viewModel()) {
 
         Spacer(modifier = Modifier.height(48.dp))
 
-        // Quick Instructions
         Card(
             modifier = Modifier.fillMaxWidth(),
             shape = RoundedCornerShape(24.dp),
@@ -169,7 +184,6 @@ fun HomeScreen(viewModel: EmergencyViewModel = viewModel()) {
 
         Spacer(modifier = Modifier.height(24.dp))
 
-        // Calming Bot Card
         Box(
             modifier = Modifier
                 .fillMaxWidth()
@@ -193,7 +207,6 @@ fun HomeScreen(viewModel: EmergencyViewModel = viewModel()) {
 
         Spacer(modifier = Modifier.height(24.dp))
 
-        // About Section
         Card(
             modifier = Modifier.fillMaxWidth(),
             shape = RoundedCornerShape(24.dp),
@@ -226,7 +239,10 @@ fun HomeScreen(viewModel: EmergencyViewModel = viewModel()) {
     }
 
     if (showBot) {
-        CalmingBotDialog(onDismiss = { showBot = false })
+        CalmingBotDialog(
+            onDismiss = { showBot = false },
+            authViewModel = authViewModel
+        )
     }
 }
 

@@ -1,10 +1,17 @@
 -- Merging decision tree log ---
 manifest
-ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:2:1-45:12
-INJECTED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:2:1-45:12
-INJECTED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:2:1-45:12
-INJECTED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:2:1-45:12
+ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:2:1-51:12
+INJECTED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:2:1-51:12
+INJECTED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:2:1-51:12
+INJECTED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:2:1-51:12
 MERGED from [com.google.maps.android:maps-compose:4.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e083b736854f3ef26685f765d57a2c0e\transformed\jetified-maps-compose-4.3.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.camera:camera-extensions:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\d0be64d7295ca4c6b8780a180359c2f2\transformed\jetified-camera-extensions-1.3.0\AndroidManifest.xml:17:1-34:12
+MERGED from [androidx.camera:camera-view:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\551625184065543d6c13f3fea680a5f3\transformed\jetified-camera-view-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-video:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\32bde8fb77b461871e8b85fc52ed4092\transformed\jetified-camera-video-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-lifecycle:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\7d643ce0995c171e672d00b28cbda9ea\transformed\jetified-camera-lifecycle-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-camera2:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\defca244ae174da3bcc2feb1582695bd\transformed\jetified-camera-camera2-1.3.0\AndroidManifest.xml:17:1-36:12
+MERGED from [androidx.camera:camera-core:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\9a77f12b8b3c2b741a7150a3c98140de\transformed\jetified-camera-core-1.3.0\AndroidManifest.xml:17:1-36:12
+MERGED from [androidx.appcompat:appcompat:1.1.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\7b0c164d0cf57379c00a07261de439a8\transformed\appcompat-1.1.0\AndroidManifest.xml:17:1-24:12
 MERGED from [com.google.maps.android:maps-ktx:5.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\6a545cdc8d4207f7a2d051b77294f1b5\transformed\jetified-maps-ktx-5.0.0\AndroidManifest.xml:18:1-23:12
 MERGED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8138db78dfad8a101244ee0860f9006f\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:17:1-44:12
 MERGED from [com.google.android.gms:play-services-location:21.0.1] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\bf7c5b1fd71d3456be9dffbacb29b5e0\transformed\jetified-play-services-location-21.0.1\AndroidManifest.xml:2:1-9:12
@@ -42,17 +49,17 @@ MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.5.4] C:\Users\JUBI
 MERGED from [androidx.compose.ui:ui-tooling-android:1.5.4] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\85bd254d0bc8f3931aba530f29814ee0\transformed\jetified-ui-tooling-release\AndroidManifest.xml:17:1-28:12
 MERGED from [androidx.compose.ui:ui-graphics-android:1.5.4] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\2a4d9b225dc8a74c7bae154feef2a27c\transformed\jetified-ui-graphics-release\AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.compose.ui:ui-test-manifest:1.5.4] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e8b45c5e8bfb60dcdcdbc5b5f64e4d62\transformed\jetified-ui-test-manifest-1.5.4\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\fb7dbaff65daef70d07e4bd921487b1e\transformed\fragment-1.1.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.activity:activity:1.8.1] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\71e2ad1316efd3f9471a953952857bb8\transformed\jetified-activity-1.8.1\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\f03367dc3a78db3e5a4682a16239fb30\transformed\legacy-support-core-ui-1.0.0\AndroidManifest.xml:17:1-22:12
-MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8d9cdcd012b652f6560e79d06dfe2a43\transformed\jetified-play-services-stats-17.0.2\AndroidManifest.xml:2:1-9:12
-MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\4e50d53f7c5b7252a6be833754f15047\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.loader:loader:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\ce3e52d5477832ec6a1fbcea47db72c0\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\58f54f9eb97d28da567c19d27a48a677\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:17:1-35:12
 MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8faa609dfadb9484646657c862f1ff04\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:17:1-35:12
-MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8ca28ab6b98b43da99ad1afc2816f9b7\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\6eb06279d98faf665579f876e886de39\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\0413ae64bb4c9de4fb1800b0ee10ba81\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\b1812f4daad45d62762417ad451088b2\transformed\jetified-lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8d9cdcd012b652f6560e79d06dfe2a43\transformed\jetified-play-services-stats-17.0.2\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\4e50d53f7c5b7252a6be833754f15047\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\ce3e52d5477832ec6a1fbcea47db72c0\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8ca28ab6b98b43da99ad1afc2816f9b7\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\9859b33e37aea541e0fa44c56cf27d8e\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\d423e1e5d75752747ad8d877a36c13e7\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.6.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\2dd4fefcfad10e58785c0587a45f208d\transformed\jetified-lifecycle-viewmodel-compose-2.6.2\AndroidManifest.xml:17:1-22:12
@@ -76,25 +83,25 @@ MERGED from [com.google.firebase:firebase-installations-interop:17.1.1] C:\Users
 MERGED from [com.google.android.gms:play-services-tasks:18.0.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\a2abb25d3c6a0f60b8c58ff9fedeb03c\transformed\jetified-play-services-tasks-18.0.2\AndroidManifest.xml:2:1-6:12
 MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\95421a88681acaffabf5638efe3f52a2\transformed\jetified-firebase-measurement-connector-19.0.0\AndroidManifest.xml:17:1-25:12
 MERGED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\f57900d3a10b2448c152e41faa1ac05e\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:16:1-26:12
-MERGED from [androidx.fragment:fragment:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\43014a51a9e40a303c62f1896385c1bc\transformed\fragment-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat-resources:1.1.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\f3e0152206a65e925e14efca89663ff8\transformed\jetified-appcompat-resources-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\ab3c89e8a55c4c53a98e70247d135e37\transformed\drawerlayout-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8992e45c78b963e0d8b482f7cffc893e\transformed\jetified-autofill-1.0.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.browser:browser:1.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\a96511d8a45a00a60738f993fdf00c63\transformed\browser-1.4.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\03a4080df3354b5ec63db0fb4057ff56\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\f1699bfb4f161a1669d8584640767732\transformed\coordinatorlayout-1.0.0\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\ab3c89e8a55c4c53a98e70247d135e37\transformed\drawerlayout-1.0.0\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e665b5aa80552d01cc5abbef0549ae69\transformed\slidingpanelayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\48fc4dd9a3333167e5a86b20a30ff93e\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\d42dfa7b16edfe9bcf25cd0b45b3c88c\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.customview:customview:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\fc78140af3af22b7851dd51a0b901067\transformed\customview-1.0.0\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\ab831ac4761e5216c48ab2c234de3471\transformed\swiperefreshlayout-1.0.0\AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\1ab27f7807a4d531eb0d1a9d954fd001\transformed\asynclayoutinflater-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.core:core:1.12.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\500f284d8f4b7556b26d65376f7a3763\transformed\core-1.12.0\AndroidManifest.xml:17:1-30:12
 MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\cd7a3172e3ecc2d2453a109d500aa875\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
 MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\04b82b305ce8adc5c5bddfd4b5aece39\transformed\jetified-core-ktx-1.12.0\AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\3fd6e997acd2171c7051efc17238342f\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.1] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8e714dcd18eaf6980763baa54a5f49cf\transformed\jetified-annotation-experimental-1.3.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\2158a0862c7fd9f1ba6aab9923097c29\transformed\exifinterface-1.3.2\AndroidManifest.xml:17:1-24:12
 MERGED from [com.google.firebase:firebase-components:17.1.5] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\85cdb0e0a351ea5eaab9fc9f63a282d4\transformed\jetified-firebase-components-17.1.5\AndroidManifest.xml:15:1-20:12
 MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\75363168a5a8c8c886115e5e979f248b\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e985f51c56cd72aff883a34c3f419894\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
 MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\d8696566cb520a679b30db8ef4b00c1c\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e2d884aa0161d3b412e47803ad9fa290\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\5fda3f83096820d79b29b7880d47aefb\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.databinding:viewbinding:7.4.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\4964ef771cf249b969ca5f13345fe1bd\transformed\jetified-viewbinding-7.4.2\AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\29634964f2bbfe635e32c268d99384e2\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [com.google.firebase:firebase-datatransport:18.1.7] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\ec1215cc9472e500732e46ac47fe6754\transformed\jetified-firebase-datatransport-18.1.7\AndroidManifest.xml:15:1-33:12
@@ -104,7 +111,6 @@ MERGED from [com.google.android.datatransport:transport-api:3.1.0] C:\Users\JUBI
 MERGED from [com.google.firebase:firebase-encoders-json:18.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\9e20b0db306e40d8f46826eb3bcd29bd\transformed\jetified-firebase-encoders-json-18.0.0\AndroidManifest.xml:15:1-23:12
 MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\fe61a137705f8e7750e7ec6bf10ba21f\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
 MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\a4b1dea53ce4d34b715e707781b886db\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\5fda3f83096820d79b29b7880d47aefb\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8a1663a89b4a98025751bb8057eb7625\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.print:print:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\160fc57dbf172cc8bcbfacfddf852ac9\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
 MERGED from [io.grpc:grpc-android:1.52.1] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\d59af5f41888c1a2988ec35997b4158d\transformed\jetified-grpc-android-1.52.1\AndroidManifest.xml:2:1-11:12
@@ -157,9 +163,41 @@ MERGED from [com.google.firebase:firebase-messaging:23.4.0] C:\Users\JUBIN\.grad
 MERGED from [com.google.firebase:firebase-messaging:23.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\cdaa56955f4bf7376fd4d738bfbf7bdd\transformed\jetified-firebase-messaging-23.4.0\AndroidManifest.xml:23:5-77
 	android:name
 		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:9:22-74
+uses-permission#android.permission.CAMERA
+ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:10:5-65
+	android:name
+		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:10:22-62
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:11:5-71
+	android:name
+		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:11:22-68
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:12:5-108
+	android:maxSdkVersion
+		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:12:79-105
+	android:name
+		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:12:22-78
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:13:5-107
+	android:maxSdkVersion
+		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:13:78-104
+	android:name
+		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:13:22-77
+uses-feature#android.hardware.camera
+ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:15:5-85
+	android:required
+		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:15:58-82
+	android:name
+		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:15:19-57
 application
-ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:11:5-43:19
-INJECTED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:11:5-43:19
+ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:17:5-49:19
+INJECTED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:17:5-49:19
+MERGED from [androidx.camera:camera-extensions:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\d0be64d7295ca4c6b8780a180359c2f2\transformed\jetified-camera-extensions-1.3.0\AndroidManifest.xml:28:5-32:19
+MERGED from [androidx.camera:camera-extensions:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\d0be64d7295ca4c6b8780a180359c2f2\transformed\jetified-camera-extensions-1.3.0\AndroidManifest.xml:28:5-32:19
+MERGED from [androidx.camera:camera-camera2:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\defca244ae174da3bcc2feb1582695bd\transformed\jetified-camera-camera2-1.3.0\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-camera2:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\defca244ae174da3bcc2feb1582695bd\transformed\jetified-camera-camera2-1.3.0\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\9a77f12b8b3c2b741a7150a3c98140de\transformed\jetified-camera-core-1.3.0\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\9a77f12b8b3c2b741a7150a3c98140de\transformed\jetified-camera-core-1.3.0\AndroidManifest.xml:23:5-34:19
 MERGED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8138db78dfad8a101244ee0860f9006f\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:36:5-42:19
 MERGED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8138db78dfad8a101244ee0860f9006f\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:36:5-42:19
 MERGED from [com.google.android.gms:play-services-location:21.0.1] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\bf7c5b1fd71d3456be9dffbacb29b5e0\transformed\jetified-play-services-location-21.0.1\AndroidManifest.xml:7:5-20
@@ -188,12 +226,12 @@ MERGED from [androidx.compose.ui:ui-tooling-android:1.5.4] C:\Users\JUBIN\.gradl
 MERGED from [androidx.compose.ui:ui-tooling-android:1.5.4] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\85bd254d0bc8f3931aba530f29814ee0\transformed\jetified-ui-tooling-release\AndroidManifest.xml:22:5-26:19
 MERGED from [androidx.compose.ui:ui-test-manifest:1.5.4] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e8b45c5e8bfb60dcdcdbc5b5f64e4d62\transformed\jetified-ui-test-manifest-1.5.4\AndroidManifest.xml:22:5-26:19
 MERGED from [androidx.compose.ui:ui-test-manifest:1.5.4] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e8b45c5e8bfb60dcdcdbc5b5f64e4d62\transformed\jetified-ui-test-manifest-1.5.4\AndroidManifest.xml:22:5-26:19
-MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8d9cdcd012b652f6560e79d06dfe2a43\transformed\jetified-play-services-stats-17.0.2\AndroidManifest.xml:7:5-20
-MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8d9cdcd012b652f6560e79d06dfe2a43\transformed\jetified-play-services-stats-17.0.2\AndroidManifest.xml:7:5-20
 MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\58f54f9eb97d28da567c19d27a48a677\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
 MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\58f54f9eb97d28da567c19d27a48a677\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
 MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8faa609dfadb9484646657c862f1ff04\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
 MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8faa609dfadb9484646657c862f1ff04\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8d9cdcd012b652f6560e79d06dfe2a43\transformed\jetified-play-services-stats-17.0.2\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8d9cdcd012b652f6560e79d06dfe2a43\transformed\jetified-play-services-stats-17.0.2\AndroidManifest.xml:7:5-20
 MERGED from [com.google.firebase:firebase-installations:17.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\d174e13689d25b736eb7e37b79210c71\transformed\jetified-firebase-installations-17.2.0\AndroidManifest.xml:11:5-22:19
 MERGED from [com.google.firebase:firebase-installations:17.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\d174e13689d25b736eb7e37b79210c71\transformed\jetified-firebase-installations-17.2.0\AndroidManifest.xml:11:5-22:19
 MERGED from [com.google.firebase:firebase-common-ktx:20.4.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\a92b134082bd2d8ac7c907ff4bf186af\transformed\jetified-firebase-common-ktx-20.4.2\AndroidManifest.xml:8:5-16:19
@@ -231,65 +269,79 @@ MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\JUBIN\.gradle\cach
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.12.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\500f284d8f4b7556b26d65376f7a3763\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:18:9-35
+		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:24:9-35
 	android:label
-		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:16:9-41
+		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:22:9-41
 	android:fullBackupContent
-		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:14:9-54
+		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:20:9-54
 	android:roundIcon
-		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:17:9-54
+		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:23:9-54
 	tools:targetApi
-		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:20:9-29
+		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:26:9-29
 	android:icon
-		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:15:9-43
+		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:21:9-43
 	android:allowBackup
-		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:12:9-35
+		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:18:9-35
 	android:theme
-		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:19:9-49
+		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:25:9-49
 	android:dataExtractionRules
-		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:13:9-65
+		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:19:9-65
 meta-data#com.google.android.geo.API_KEY
-ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:22:9-24:71
+ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:28:9-30:71
 	android:value
-		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:24:13-68
+		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:30:13-68
 	android:name
-		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:23:13-58
+		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:29:13-58
 activity#com.jubin.womensafety.MainActivity
-ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:26:9-34:20
+ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:32:9-40:20
 	android:exported
-		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:28:13-36
+		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:34:13-36
 	android:theme
-		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:29:13-53
+		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:35:13-53
 	android:name
-		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:27:13-41
+		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:33:13-41
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:30:13-33:29
+ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:36:13-39:29
 action#android.intent.action.MAIN
-ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:31:17-69
+ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:37:17-69
 	android:name
-		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:31:25-66
+		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:37:25-66
 category#android.intent.category.LAUNCHER
-ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:32:17-77
+ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:38:17-77
 	android:name
-		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:32:27-74
+		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:38:27-74
 service#com.jubin.womensafety.service.MyFirebaseMessagingService
-ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:36:9-42:19
+ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:42:9-48:19
 	android:exported
-		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:38:13-37
+		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:44:13-37
 	android:name
-		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:37:13-63
+		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:43:13-63
 intent-filter#action:name:com.google.firebase.MESSAGING_EVENT
-ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:39:13-41:29
+ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:45:13-47:29
 action#com.google.firebase.MESSAGING_EVENT
-ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:40:17-78
+ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:46:17-78
 	android:name
-		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:40:25-75
+		ADDED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml:46:25-75
 uses-sdk
 INJECTED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml
 INJECTED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml
 MERGED from [com.google.maps.android:maps-compose:4.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e083b736854f3ef26685f765d57a2c0e\transformed\jetified-maps-compose-4.3.0\AndroidManifest.xml:20:5-44
 MERGED from [com.google.maps.android:maps-compose:4.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e083b736854f3ef26685f765d57a2c0e\transformed\jetified-maps-compose-4.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.camera:camera-extensions:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\d0be64d7295ca4c6b8780a180359c2f2\transformed\jetified-camera-extensions-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.camera:camera-extensions:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\d0be64d7295ca4c6b8780a180359c2f2\transformed\jetified-camera-extensions-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.camera:camera-view:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\551625184065543d6c13f3fea680a5f3\transformed\jetified-camera-view-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-view:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\551625184065543d6c13f3fea680a5f3\transformed\jetified-camera-view-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-video:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\32bde8fb77b461871e8b85fc52ed4092\transformed\jetified-camera-video-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-video:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\32bde8fb77b461871e8b85fc52ed4092\transformed\jetified-camera-video-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\7d643ce0995c171e672d00b28cbda9ea\transformed\jetified-camera-lifecycle-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\7d643ce0995c171e672d00b28cbda9ea\transformed\jetified-camera-lifecycle-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-camera2:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\defca244ae174da3bcc2feb1582695bd\transformed\jetified-camera-camera2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-camera2:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\defca244ae174da3bcc2feb1582695bd\transformed\jetified-camera-camera2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\9a77f12b8b3c2b741a7150a3c98140de\transformed\jetified-camera-core-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\9a77f12b8b3c2b741a7150a3c98140de\transformed\jetified-camera-core-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.appcompat:appcompat:1.1.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\7b0c164d0cf57379c00a07261de439a8\transformed\appcompat-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat:1.1.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\7b0c164d0cf57379c00a07261de439a8\transformed\appcompat-1.1.0\AndroidManifest.xml:20:5-22:41
 MERGED from [com.google.maps.android:maps-ktx:5.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\6a545cdc8d4207f7a2d051b77294f1b5\transformed\jetified-maps-ktx-5.0.0\AndroidManifest.xml:21:5-44
 MERGED from [com.google.maps.android:maps-ktx:5.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\6a545cdc8d4207f7a2d051b77294f1b5\transformed\jetified-maps-ktx-5.0.0\AndroidManifest.xml:21:5-44
 MERGED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8138db78dfad8a101244ee0860f9006f\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:20:5-44
@@ -364,28 +416,28 @@ MERGED from [androidx.compose.ui:ui-graphics-android:1.5.4] C:\Users\JUBIN\.grad
 MERGED from [androidx.compose.ui:ui-graphics-android:1.5.4] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\2a4d9b225dc8a74c7bae154feef2a27c\transformed\jetified-ui-graphics-release\AndroidManifest.xml:5:5-44
 MERGED from [androidx.compose.ui:ui-test-manifest:1.5.4] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e8b45c5e8bfb60dcdcdbc5b5f64e4d62\transformed\jetified-ui-test-manifest-1.5.4\AndroidManifest.xml:20:5-44
 MERGED from [androidx.compose.ui:ui-test-manifest:1.5.4] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e8b45c5e8bfb60dcdcdbc5b5f64e4d62\transformed\jetified-ui-test-manifest-1.5.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\fb7dbaff65daef70d07e4bd921487b1e\transformed\fragment-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\fb7dbaff65daef70d07e4bd921487b1e\transformed\fragment-1.1.0\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.activity:activity:1.8.1] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\71e2ad1316efd3f9471a953952857bb8\transformed\jetified-activity-1.8.1\AndroidManifest.xml:20:5-44
 MERGED from [androidx.activity:activity:1.8.1] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\71e2ad1316efd3f9471a953952857bb8\transformed\jetified-activity-1.8.1\AndroidManifest.xml:20:5-44
-MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\f03367dc3a78db3e5a4682a16239fb30\transformed\legacy-support-core-ui-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\f03367dc3a78db3e5a4682a16239fb30\transformed\legacy-support-core-ui-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8d9cdcd012b652f6560e79d06dfe2a43\transformed\jetified-play-services-stats-17.0.2\AndroidManifest.xml:5:5-44
-MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8d9cdcd012b652f6560e79d06dfe2a43\transformed\jetified-play-services-stats-17.0.2\AndroidManifest.xml:5:5-44
-MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\4e50d53f7c5b7252a6be833754f15047\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\4e50d53f7c5b7252a6be833754f15047\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.loader:loader:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\ce3e52d5477832ec6a1fbcea47db72c0\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.loader:loader:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\ce3e52d5477832ec6a1fbcea47db72c0\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\58f54f9eb97d28da567c19d27a48a677\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:21:5-44
 MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\58f54f9eb97d28da567c19d27a48a677\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:21:5-44
 MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8faa609dfadb9484646657c862f1ff04\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
 MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8faa609dfadb9484646657c862f1ff04\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8ca28ab6b98b43da99ad1afc2816f9b7\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8ca28ab6b98b43da99ad1afc2816f9b7\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
 MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\6eb06279d98faf665579f876e886de39\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
 MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\6eb06279d98faf665579f876e886de39\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\0413ae64bb4c9de4fb1800b0ee10ba81\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\0413ae64bb4c9de4fb1800b0ee10ba81\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\b1812f4daad45d62762417ad451088b2\transformed\jetified-lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:20:5-44
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\b1812f4daad45d62762417ad451088b2\transformed\jetified-lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8d9cdcd012b652f6560e79d06dfe2a43\transformed\jetified-play-services-stats-17.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8d9cdcd012b652f6560e79d06dfe2a43\transformed\jetified-play-services-stats-17.0.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\4e50d53f7c5b7252a6be833754f15047\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\4e50d53f7c5b7252a6be833754f15047\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\ce3e52d5477832ec6a1fbcea47db72c0\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\ce3e52d5477832ec6a1fbcea47db72c0\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8ca28ab6b98b43da99ad1afc2816f9b7\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8ca28ab6b98b43da99ad1afc2816f9b7\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
 MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\9859b33e37aea541e0fa44c56cf27d8e\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
 MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\9859b33e37aea541e0fa44c56cf27d8e\transformed\jetified-savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
 MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\d423e1e5d75752747ad8d877a36c13e7\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
@@ -432,34 +484,32 @@ MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users
 MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\95421a88681acaffabf5638efe3f52a2\transformed\jetified-firebase-measurement-connector-19.0.0\AndroidManifest.xml:20:5-44
 MERGED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\f57900d3a10b2448c152e41faa1ac05e\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:18:5-43
 MERGED from [com.google.android.gms:play-services-basement:18.1.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\f57900d3a10b2448c152e41faa1ac05e\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:18:5-43
-MERGED from [androidx.fragment:fragment:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\43014a51a9e40a303c62f1896385c1bc\transformed\fragment-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.fragment:fragment:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\43014a51a9e40a303c62f1896385c1bc\transformed\fragment-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.1.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\f3e0152206a65e925e14efca89663ff8\transformed\jetified-appcompat-resources-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.1.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\f3e0152206a65e925e14efca89663ff8\transformed\jetified-appcompat-resources-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\ab3c89e8a55c4c53a98e70247d135e37\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\ab3c89e8a55c4c53a98e70247d135e37\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8992e45c78b963e0d8b482f7cffc893e\transformed\jetified-autofill-1.0.0\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8992e45c78b963e0d8b482f7cffc893e\transformed\jetified-autofill-1.0.0\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.browser:browser:1.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\a96511d8a45a00a60738f993fdf00c63\transformed\browser-1.4.0\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.browser:browser:1.4.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\a96511d8a45a00a60738f993fdf00c63\transformed\browser-1.4.0\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\03a4080df3354b5ec63db0fb4057ff56\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\03a4080df3354b5ec63db0fb4057ff56\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\f1699bfb4f161a1669d8584640767732\transformed\coordinatorlayout-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\f1699bfb4f161a1669d8584640767732\transformed\coordinatorlayout-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\ab3c89e8a55c4c53a98e70247d135e37\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\ab3c89e8a55c4c53a98e70247d135e37\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e665b5aa80552d01cc5abbef0549ae69\transformed\slidingpanelayout-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e665b5aa80552d01cc5abbef0549ae69\transformed\slidingpanelayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\48fc4dd9a3333167e5a86b20a30ff93e\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\48fc4dd9a3333167e5a86b20a30ff93e\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\d42dfa7b16edfe9bcf25cd0b45b3c88c\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\d42dfa7b16edfe9bcf25cd0b45b3c88c\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.customview:customview:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\fc78140af3af22b7851dd51a0b901067\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.customview:customview:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\fc78140af3af22b7851dd51a0b901067\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\ab831ac4761e5216c48ab2c234de3471\transformed\swiperefreshlayout-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\ab831ac4761e5216c48ab2c234de3471\transformed\swiperefreshlayout-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\1ab27f7807a4d531eb0d1a9d954fd001\transformed\asynclayoutinflater-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\1ab27f7807a4d531eb0d1a9d954fd001\transformed\asynclayoutinflater-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.core:core:1.12.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\500f284d8f4b7556b26d65376f7a3763\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.core:core:1.12.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\500f284d8f4b7556b26d65376f7a3763\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\cd7a3172e3ecc2d2453a109d500aa875\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
 MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\cd7a3172e3ecc2d2453a109d500aa875\transformed\jetified-customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
 MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\04b82b305ce8adc5c5bddfd4b5aece39\transformed\jetified-core-ktx-1.12.0\AndroidManifest.xml:5:5-44
 MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\04b82b305ce8adc5c5bddfd4b5aece39\transformed\jetified-core-ktx-1.12.0\AndroidManifest.xml:5:5-44
-MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\3fd6e997acd2171c7051efc17238342f\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.annotation:annotation-experimental:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\3fd6e997acd2171c7051efc17238342f\transformed\jetified-annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.1] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8e714dcd18eaf6980763baa54a5f49cf\transformed\jetified-annotation-experimental-1.3.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.1] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8e714dcd18eaf6980763baa54a5f49cf\transformed\jetified-annotation-experimental-1.3.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.3.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\2158a0862c7fd9f1ba6aab9923097c29\transformed\exifinterface-1.3.2\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\2158a0862c7fd9f1ba6aab9923097c29\transformed\exifinterface-1.3.2\AndroidManifest.xml:20:5-22:41
 MERGED from [com.google.firebase:firebase-components:17.1.5] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\85cdb0e0a351ea5eaab9fc9f63a282d4\transformed\jetified-firebase-components-17.1.5\AndroidManifest.xml:18:5-44
 MERGED from [com.google.firebase:firebase-components:17.1.5] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\85cdb0e0a351ea5eaab9fc9f63a282d4\transformed\jetified-firebase-components-17.1.5\AndroidManifest.xml:18:5-44
 MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\75363168a5a8c8c886115e5e979f248b\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
@@ -470,6 +520,8 @@ MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\JUBIN\.gradle\cache
 MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\d8696566cb520a679b30db8ef4b00c1c\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e2d884aa0161d3b412e47803ad9fa290\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
 MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\e2d884aa0161d3b412e47803ad9fa290\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\5fda3f83096820d79b29b7880d47aefb\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\5fda3f83096820d79b29b7880d47aefb\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.databinding:viewbinding:7.4.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\4964ef771cf249b969ca5f13345fe1bd\transformed\jetified-viewbinding-7.4.2\AndroidManifest.xml:5:5-44
 MERGED from [androidx.databinding:viewbinding:7.4.2] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\4964ef771cf249b969ca5f13345fe1bd\transformed\jetified-viewbinding-7.4.2\AndroidManifest.xml:5:5-44
 MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\29634964f2bbfe635e32c268d99384e2\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
@@ -488,8 +540,6 @@ MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\JUBIN\.gradle\cach
 MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\fe61a137705f8e7750e7ec6bf10ba21f\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
 MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\a4b1dea53ce4d34b715e707781b886db\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\a4b1dea53ce4d34b715e707781b886db\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\5fda3f83096820d79b29b7880d47aefb\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
-MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\5fda3f83096820d79b29b7880d47aefb\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8a1663a89b4a98025751bb8057eb7625\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8a1663a89b4a98025751bb8057eb7625\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.print:print:1.0.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\160fc57dbf172cc8bcbfacfddf852ac9\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
@@ -504,6 +554,42 @@ MERGED from [com.google.firebase:protolite-well-known-types:18.0.0] C:\Users\JUB
 		INJECTED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml
 	android:minSdkVersion
 		INJECTED from C:\Users\JUBIN\Desktop\appp\app\src\main\AndroidManifest.xml
+queries
+ADDED from [androidx.camera:camera-extensions:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\d0be64d7295ca4c6b8780a180359c2f2\transformed\jetified-camera-extensions-1.3.0\AndroidManifest.xml:22:5-26:15
+MERGED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8138db78dfad8a101244ee0860f9006f\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:30:5-34:15
+MERGED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8138db78dfad8a101244ee0860f9006f\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:30:5-34:15
+intent#action:name:androidx.camera.extensions.action.VENDOR_ACTION
+ADDED from [androidx.camera:camera-extensions:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\d0be64d7295ca4c6b8780a180359c2f2\transformed\jetified-camera-extensions-1.3.0\AndroidManifest.xml:23:9-25:18
+action#androidx.camera.extensions.action.VENDOR_ACTION
+ADDED from [androidx.camera:camera-extensions:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\d0be64d7295ca4c6b8780a180359c2f2\transformed\jetified-camera-extensions-1.3.0\AndroidManifest.xml:24:13-86
+	android:name
+		ADDED from [androidx.camera:camera-extensions:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\d0be64d7295ca4c6b8780a180359c2f2\transformed\jetified-camera-extensions-1.3.0\AndroidManifest.xml:24:21-83
+uses-library#androidx.camera.extensions.impl
+ADDED from [androidx.camera:camera-extensions:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\d0be64d7295ca4c6b8780a180359c2f2\transformed\jetified-camera-extensions-1.3.0\AndroidManifest.xml:29:9-31:40
+	android:required
+		ADDED from [androidx.camera:camera-extensions:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\d0be64d7295ca4c6b8780a180359c2f2\transformed\jetified-camera-extensions-1.3.0\AndroidManifest.xml:31:13-37
+	android:name
+		ADDED from [androidx.camera:camera-extensions:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\d0be64d7295ca4c6b8780a180359c2f2\transformed\jetified-camera-extensions-1.3.0\AndroidManifest.xml:30:13-59
+service#androidx.camera.core.impl.MetadataHolderService
+ADDED from [androidx.camera:camera-camera2:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\defca244ae174da3bcc2feb1582695bd\transformed\jetified-camera-camera2-1.3.0\AndroidManifest.xml:24:9-33:19
+MERGED from [androidx.camera:camera-core:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\9a77f12b8b3c2b741a7150a3c98140de\transformed\jetified-camera-core-1.3.0\AndroidManifest.xml:29:9-33:78
+MERGED from [androidx.camera:camera-core:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\9a77f12b8b3c2b741a7150a3c98140de\transformed\jetified-camera-core-1.3.0\AndroidManifest.xml:29:9-33:78
+	tools:node
+		ADDED from [androidx.camera:camera-camera2:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\defca244ae174da3bcc2feb1582695bd\transformed\jetified-camera-camera2-1.3.0\AndroidManifest.xml:29:13-31
+	android:enabled
+		ADDED from [androidx.camera:camera-camera2:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\defca244ae174da3bcc2feb1582695bd\transformed\jetified-camera-camera2-1.3.0\AndroidManifest.xml:26:13-36
+	android:exported
+		ADDED from [androidx.camera:camera-camera2:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\defca244ae174da3bcc2feb1582695bd\transformed\jetified-camera-camera2-1.3.0\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.camera:camera-camera2:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\defca244ae174da3bcc2feb1582695bd\transformed\jetified-camera-camera2-1.3.0\AndroidManifest.xml:28:13-75
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\defca244ae174da3bcc2feb1582695bd\transformed\jetified-camera-camera2-1.3.0\AndroidManifest.xml:25:13-75
+meta-data#androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER
+ADDED from [androidx.camera:camera-camera2:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\defca244ae174da3bcc2feb1582695bd\transformed\jetified-camera-camera2-1.3.0\AndroidManifest.xml:30:13-32:89
+	android:value
+		ADDED from [androidx.camera:camera-camera2:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\defca244ae174da3bcc2feb1582695bd\transformed\jetified-camera-camera2-1.3.0\AndroidManifest.xml:32:17-86
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\defca244ae174da3bcc2feb1582695bd\transformed\jetified-camera-camera2-1.3.0\AndroidManifest.xml:31:17-103
 uses-permission#android.permission.ACCESS_NETWORK_STATE
 ADDED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8138db78dfad8a101244ee0860f9006f\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:23:5-79
 MERGED from [com.google.firebase:firebase-database:20.3.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\afa5a185d7cc300eee224498c0c26b87\transformed\jetified-firebase-database-20.3.0\AndroidManifest.xml:22:5-79
@@ -534,8 +620,6 @@ ADDED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\JUBIN\.gr
 		ADDED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8138db78dfad8a101244ee0860f9006f\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:27:9-41
 	android:required
 		ADDED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8138db78dfad8a101244ee0860f9006f\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:28:9-32
-queries
-ADDED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8138db78dfad8a101244ee0860f9006f\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:30:5-34:15
 package#com.google.android.apps.maps
 ADDED from [com.google.android.gms:play-services-maps:18.2.0] C:\Users\JUBIN\.gradle\caches\8.10.2\transforms\8138db78dfad8a101244ee0860f9006f\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:33:9-64
 	android:name

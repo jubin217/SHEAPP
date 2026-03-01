@@ -9,6 +9,7 @@ import android.content.Intent
 import android.location.Location
 import android.os.Build
 import android.telephony.SmsManager
+import android.util.Log
 import android.widget.Toast
 import androidx.core.app.NotificationCompat
 import androidx.lifecycle.ViewModel
@@ -37,6 +38,8 @@ class EmergencyViewModel : ViewModel() {
     val isEmergencyActive: StateFlow<Boolean> = _isEmergencyActive
 
     private var emergencyListener: ListenerRegistration? = null
+    private var riskZoneListener: ListenerRegistration? = null
+    private var adminRiskListener: ListenerRegistration? = null
 
     init {
         fetchContacts()
@@ -72,6 +75,108 @@ class EmergencyViewModel : ViewModel() {
                     }
                 }
             }
+            
+        startRiskZoneListener(context)
+        startAdminRiskZoneListener(context)
+    }
+
+    private fun startAdminRiskZoneListener(context: Context) {
+        adminRiskListener?.remove()
+        adminRiskListener = db.collection("risk_zones")
+            .addSnapshotListener { snapshots, e ->
+                if (e != null || snapshots == null) return@addSnapshotListener
+                
+                val zones = snapshots.documents.mapNotNull { it.data }
+                checkUserInAdminRiskZone(context, zones)
+            }
+    }
+
+    private fun startRiskZoneListener(context: Context) {
+        riskZoneListener?.remove()
+        riskZoneListener = db.collection("emergency_history")
+            .addSnapshotListener { snapshots, e ->
+                if (e != null || snapshots == null) return@addSnapshotListener
+                
+                val thirtyDaysAgo = System.currentTimeMillis() - (30L * 24 * 60 * 60 * 1000)
+                val recentEmergencies = snapshots.documents.mapNotNull { it.data }
+                    .filter { (it["timestamp"] as? Long ?: 0) > thirtyDaysAgo }
+
+                if (recentEmergencies.isNotEmpty()) {
+                    checkUserInHeatmapRiskZone(context, recentEmergencies)
+                }
+            }
+    }
+
+    @SuppressLint("MissingPermission")
+    private fun checkUserInAdminRiskZone(context: Context, zones: List<Map<String, Any>>) {
+        val fusedLocationClient = LocationServices.getFusedLocationProviderClient(context)
+        fusedLocationClient.lastLocation.addOnSuccessListener { myLocation ->
+            if (myLocation != null) {
+                for (zone in zones) {
+                    val lat = zone["lat"] as? Double ?: continue
+                    val lng = zone["lng"] as? Double ?: continue
+                    val radius = (zone["radius"] as? Number)?.toDouble() ?: 500.0
+                    val reason = zone["reason"] as? String ?: "High Risk Area"
+
+                    val results = FloatArray(1)
+                    Location.distanceBetween(myLocation.latitude, myLocation.longitude, lat, lng, results)
+                    if (results[0] < radius) {
+                        sendRiskNotification(context, "⚠️ Admin Security Alert", "You've entered a known risk area: $reason. Please stay alert.")
+                        break
+                    }
+                }
+            }
+        }
+    }
+
+    @SuppressLint("MissingPermission")
+    private fun checkUserInHeatmapRiskZone(context: Context, history: List<Map<String, Any>>) {
+        val fusedLocationClient = LocationServices.getFusedLocationProviderClient(context)
+        fusedLocationClient.lastLocation.addOnSuccessListener { myLocation ->
+            if (myLocation != null) {
+                for (record in history) {
+                    val lat = record["lat"] as? Double ?: continue
+                    val lng = record["lng"] as? Double ?: continue
+                    
+                    val myDistResults = FloatArray(1)
+                    Location.distanceBetween(myLocation.latitude, myLocation.longitude, lat, lng, myDistResults)
+                    
+                    if (myDistResults[0] < 200) {
+                        val nearbyCount = history.count { other ->
+                            val oLat = other["lat"] as? Double ?: return@count false
+                            val oLng = other["lng"] as? Double ?: return@count false
+                            val distResults = FloatArray(1)
+                            Location.distanceBetween(lat, lng, oLat, oLng, distResults)
+                            distResults[0] < 200
+                        }
+
+                        if (nearbyCount >= 3) {
+                            sendRiskNotification(context, "⚠️ High Risk Zone", "You've entered an area with multiple recent emergencies. Please stay alert.")
+                            break
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    private fun sendRiskNotification(context: Context, title: String, message: String) {
+        val channelId = "risk_zone_alerts"
+        val notificationManager = context.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
+
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            val channel = NotificationChannel(channelId, "Risk Alerts", NotificationManager.IMPORTANCE_HIGH)
+            notificationManager.createNotificationChannel(channel)
+        }
+
+        val builder = NotificationCompat.Builder(context, channelId)
+            .setSmallIcon(android.R.drawable.ic_dialog_alert)
+            .setContentTitle(title)
+            .setContentText(message)
+            .setPriority(NotificationCompat.PRIORITY_HIGH)
+            .setAutoCancel(true)
+
+        notificationManager.notify(2002, builder.build())
     }
 
     @SuppressLint("MissingPermission")
@@ -124,10 +229,21 @@ class EmergencyViewModel : ViewModel() {
 
     fun addContact(name: String, phone: String) {
         val uid = auth.currentUser?.uid ?: return
-        val newContact = EmergencyContact(name, phone)
-        val timestamp = SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'", Locale.US).apply { 
-            timeZone = TimeZone.getTimeZone("UTC") 
-        }.format(Date())
+        
+        // Generate ISO 8601 timestamp
+        val sdf = SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'", Locale.US)
+        sdf.timeZone = TimeZone.getTimeZone("UTC")
+        val timestamp = sdf.format(Date())
+
+        val newContact = hashMapOf(
+            "name" to name,
+            "phone" to phone,
+            "addedAt" to timestamp,
+            "isPrimary" to false,
+            "relationship" to "",
+            "email" to "",
+            "id" to UUID.randomUUID().toString()
+        )
 
         db.collection("users").document(uid).update(
             "emergencyContacts", FieldValue.arrayUnion(newContact),
@@ -137,14 +253,29 @@ class EmergencyViewModel : ViewModel() {
 
     fun deleteContact(contact: EmergencyContact) {
         val uid = auth.currentUser?.uid ?: return
-        val timestamp = SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'", Locale.US).apply { 
-            timeZone = TimeZone.getTimeZone("UTC") 
-        }.format(Date())
+        
+        // Generate ISO 8601 timestamp
+        val sdf = SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'", Locale.US)
+        sdf.timeZone = TimeZone.getTimeZone("UTC")
+        val timestamp = sdf.format(Date())
 
-        db.collection("users").document(uid).update(
-            "emergencyContacts", FieldValue.arrayRemove(contact),
-            "updatedAt", timestamp
-        )
+        // To delete from an array in Firestore, the object must match exactly.
+        // We'll fetch the document, find the matching contact, and then remove it.
+        db.collection("users").document(uid).get().addOnSuccessListener { snapshot ->
+            if (snapshot.exists()) {
+                val contacts = snapshot.get("emergencyContacts") as? List<Map<String, Any>> ?: return@addOnSuccessListener
+                val contactToRemove = contacts.find { 
+                    it["phone"] == contact.phone && it["name"] == contact.name 
+                }
+                
+                if (contactToRemove != null) {
+                    db.collection("users").document(uid).update(
+                        "emergencyContacts", FieldValue.arrayRemove(contactToRemove),
+                        "updatedAt", timestamp
+                    )
+                }
+            }
+        }
     }
 
     @SuppressLint("MissingPermission")
@@ -153,13 +284,13 @@ class EmergencyViewModel : ViewModel() {
         _isEmergencyActive.value = true
         
         val uid = auth.currentUser?.uid ?: return
-        val timestamp = SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'", Locale.US).apply { 
+        val timestampStr = SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'", Locale.US).apply { 
             timeZone = TimeZone.getTimeZone("UTC") 
         }.format(Date())
 
         db.collection("users").document(uid).update(
             "emergencyTriggerCount", FieldValue.increment(1),
-            "updatedAt", timestamp
+            "updatedAt", timestampStr
         )
 
         val fusedLocationClient = LocationServices.getFusedLocationProviderClient(context)
@@ -174,7 +305,11 @@ class EmergencyViewModel : ViewModel() {
                     "lng" to location.longitude,
                     "timestamp" to System.currentTimeMillis()
                 )
+                
+                // Add to both current and history
                 db.collection("active_emergencies").document(uid).set(alert)
+                db.collection("emergency_history").add(alert)
+                
                 Toast.makeText(context, "SOS Sent!", Toast.LENGTH_LONG).show()
             }
         }
@@ -216,5 +351,7 @@ class EmergencyViewModel : ViewModel() {
     override fun onCleared() {
         super.onCleared()
         emergencyListener?.remove()
+        riskZoneListener?.remove()
+        adminRiskListener?.remove()
     }
 }

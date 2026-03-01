@@ -1,74 +1,100 @@
 ==========================================================
-                SHE APP - PROJECT DOCUMENTATION
+                SHE APP - COMPLETE TECHNICAL DOCUMENTATION
 ==========================================================
 
 1. PROJECT OVERVIEW
 ------------------
-SHE App is a professional-grade Women's Safety application built with modern Android development practices. It provides a community-driven safety network that allows users to trigger immediate emergency alerts, notify trusted contacts, and receive automatic warnings if someone nearby needs help.
+SHE App is a professional Women's Safety application developed using Android Jetpack Compose and Firebase. The app serves as a community-driven safety network, providing real-time emergency response, automated evidence collection, AI-powered emotional support, and proactive risk detection.
 
-2. CORE FEATURES
----------------
-A. Real-Time SOS System:
-   - A pulsing "SOS" button triggers a high-priority emergency protocol.
-   - Automatically sends an SMS with the user's live Google Maps location to all trusted contacts.
-   - Updates the user's profile with the emergency event count.
+2. CORE FEATURES & DETAILED IMPLEMENTATION
+----------------------------------------
 
-B. Community Nearby Alerts:
-   - Automatic background listener that detects if another user within a 5km radius has triggered an SOS.
-   - Triggers a system notification even if the app is not actively being used.
-   - Tapping the notification automatically opens Google Maps for turn-by-next-turn navigation to the victim's location.
+A. Real-Time SOS System
+   - Mechanism: A high-glow, pulsing button on the Home Screen triggers the "Emergency Protocol."
+   - Logic Sequence: 
+     1. Database Logging: Creates a high-priority record in 'active_emergencies' with user UID, precise GPS (Lat/Lng), and Timestamp.
+     2. SMS Broadcast: The 'SmsManager' iterates through the 'emergencyContacts' array and sends an automated SMS with a Google Maps URL (https://www.google.com/maps?q=lat,lng).
+     3. Profile Sync: Increments 'emergencyTriggerCount' in the user document using atomic 'FieldValue.increment(1)'.
 
-C. Intelligent Safe-Zone Mapping:
-   - Interactive Google Map that auto-zooms to the user's high-accuracy location.
-   - Displays nearby "Safe Places" such as Police Stations, Churches, and Hostels with real-time distance calculations (in KM).
-   - Quick-access emergency helpline directory.
+B. Automatic Evidence Capture (Zero-Touch)
+   - Technology: Android CameraX API (Core, Video, and Lifecycle libraries).
+   - Logic: Upon SOS trigger, the app invokes 'takePhoto()' and 'startSilentRecording()' without displaying a camera preview.
+   - Storage:
+     * Photos: High-resolution JPEGs saved in 'Pictures/SHE-App-Emergency/'.
+     * Videos: MP4 files with audio saved in 'Movies/SHE-App-Emergency/'.
+   - File Naming: Uses 'SHE_PHOTO_YYYY-MM-DD-HH-mm-ss' format for forensic utility.
 
-D. Anxiety Support (Calming Bot):
-   - A built-in AI-powered chat interface designed to assist users feeling anxious or followed.
-   - Uses therapeutic text responses to help users stay calm while help arrives.
+C. Community Nearby Alerts
+   - Technology: Firestore Snapshot Listener + Android Notification System.
+   - Algorithm: Proximity Detection.
+     1. All instances of the app listen to the 'active_emergencies' collection.
+     2. When a new emergency is added, the app retrieves its coordinates.
+     3. It calculates the distance between the local user and the victim using the 'Haversine Formula' (provided by Location.distanceBetween).
+     4. If the distance is < 5000 meters, it triggers a 'NotificationCompat' alert.
+   - Rescue Navigation: Tapping the alert triggers a 'google.navigation' Intent that opens the Google Maps app set to the victim's location.
 
-E. Trusted Circle Management:
-   - Modern, card-based interface to manage emergency contacts.
-   - Uses Firestore Array Union/Remove operations for real-time synchronization across devices.
+D. Multi-Layer Risk Zone Alerts
+   - Method 2 (Heatmap Algorithm): 
+     1. App scans 'emergency_history' for events within the last 30 days.
+     2. It counts how many SOS events occurred within a 200m radius of the user's current spot.
+     3. If count >= 3, it triggers a "High Risk Zone" alert.
+   - Method 3 (Admin Defined): 
+     1. Monitors a 'risk_zones' collection where an administrator can manually set Lat/Lng, Radius, and Reason.
+     2. Triggers a specialized alert if the user enters these pre-defined zones.
 
-3. TECHNICAL STACK (WHAT WE ARE USING)
-------------------------------------
-- UI Framework: Jetpack Compose (Modern declarative UI)
-- Design System: Material 3 (Advanced styling, gradients, and animations)
-- Backend: Firebase
-    - Firebase Auth: Secure email/password authentication and session management.
-    - Cloud Firestore: Real-time NoSQL database for user profiles and emergency logs.
-    - Snapshot Listeners: Used for instant UI updates when data changes in the cloud.
-- Maps & Location: 
-    - Google Maps SDK for Android: High-performance map rendering.
-    - FusedLocationProvider: Energy-efficient and high-accuracy GPS tracking.
-- Navigation: Compose Navigation (Single Activity Architecture).
+E. Safe-Zone Mapping
+   - Technology: Google Maps SDK for Android + FusedLocationProvider.
+   - Implementation: Automatically zooms to user location. Displays nearby Police Stations, Churches, and Hostels with dynamic markers. Distance is calculated in real-time and displayed in kilometers.
 
-4. HOW IT WORKS (LOGIC & ALGORITHMS)
------------------------------------
-A. SOS Trigger Logic:
-   When SOS is pressed, the app executes three concurrent tasks:
-   1. Database Log: Adds a document to the 'active_emergencies' collection containing {UID, Lat, Lng, Timestamp}.
-   2. SMS Broadcast: Iterates through the local contact list and sends a pre-formatted SMS using the Android SmsManager system service.
-   3. Incrementer: Uses the atomic 'FieldValue.increment(1)' to update the 'emergencyTriggerCount' in the user document.
+F. AI Calming Companion (Context-Aware)
+   - Technology: Hugging Face Inference API (Model: zai-org/GLM-5:novita).
+   - Execution Logic:
+     1. Prompt Engineering: Every user message is wrapped in a "System Instruction" that includes the user's real name, current SOS status, and the number of emergency contacts they have.
+     2. Network: Uses 'OkHttp' to send a POST request to 'https://router.huggingface.co/v1/chat/completions'.
+     3. State Awareness: If SOS is active, the bot prioritizes safety instructions and reassurance over general conversation.
 
-B. Nearby Alert Algorithm (Proximity Logic):
-   The app uses a Proximity Detection Algorithm rather than a simple database query:
-   1. Every app instance listens to the 'active_emergencies' collection.
-   2. When a new emergency document is 'ADDED', the app calculates the distance between its own location and the target location using the "Haversine Formula" (implemented via Location.distanceBetween).
-   3. If Distance < 5000 meters, it creates a Notification Channel and triggers a high-priority heads-up alert.
+3. TECHNICAL STACK & LIBRARIES
+----------------------------
+- UI Framework: Jetpack Compose (Declarative UI)
+- Backend: Firebase (Auth, Firestore, Messaging)
+- AI Model: GLM-5 (zai-org) via Hugging Face Router
+- Location Services: Google Play Services (Maps, Location)
+- Media: Android CameraX
+- Networking: OkHttp (REST), Gson (JSON Parsing)
+- Architecture: MVVM (Model-View-ViewModel)
 
-C. Foreground Intent Handling:
-   The app uses Intent Extras to pass GPS coordinates from a system notification directly into an external Google Maps navigation intent, enabling one-tap rescue.
+4. DETAILED CODE DIRECTORY
+-------------------------
 
-5. CODE ARCHITECTURE
--------------------
-The project follows the MVVM (Model-View-ViewModel) architecture:
-- Model: 'User.kt' defines the data structure matching your Firestore schema exactly.
-- View: Jetpack Compose screens (HomeScreen, MapScreen, etc.) that react to state changes.
-- ViewModel: 
-    - 'AuthViewModel': Handles all login, signup, and real-time profile data synchronization.
-    - 'EmergencyViewModel': Encapsulates the SOS logic, SMS services, and nearby listener background tasks.
+A. MainActivity.kt
+   - Global Navigation Controller.
+   - Permission Handler: Requests Camera, Location, SMS, and Microphone access.
+   - Deep Link Handler: Processes Notification clicks to launch Google Maps navigation.
+
+B. EmergencyViewModel.kt
+   - The Central Logic Controller.
+   - Functions:
+     * 'triggerEmergency()': Orchestrates SMS, Database, and Counter tasks.
+     * 'checkUserInHeatmapRiskZone()': Implementation of the 3-event/200m/30day algorithm.
+     * 'startNearbyEmergencyListener()': Real-time monitoring of global SOS events.
+
+C. CalmingBotDialog.kt
+   - AI Interaction UI.
+   - 'fetchAIResponse()': Asynchronous function that builds the context-aware prompt and communicates with Hugging Face servers.
+
+D. MapScreen.kt
+   - Google Maps implementation.
+   - Uses 'rememberCameraPositionState' for smooth camera animations and 'LaunchedEffect' for automatic location fetching.
+
+E. CameraHelper.kt
+   - Low-level CameraX implementation.
+   - Binds camera lifecycle to the app's state to allow silent background recording.
+
+5. INSTALLATION & SETUP
+----------------------
+1. API Keys: Requires Google Maps API Key (Manifest) and Hugging Face Token (Bot Dialog).
+2. Firebase: Requires 'google-services.json' in the 'app/' folder.
+3. Permissions: Requires user approval for Fine Location, Camera, Audio, and SMS.
 
 ==========================================================
 END OF DOCUMENTATION
