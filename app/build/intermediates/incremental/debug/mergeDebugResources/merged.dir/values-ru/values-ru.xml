@@ -105,6 +105,14 @@
     <string msgid="6610465462668679431" name="not_selected">"Не выбрано"</string>
     <string msgid="875452955155264703" name="off">"Отключено"</string>
     <string msgid="8655164131929253426" name="on">"Включено"</string>
+    <string name="places_autocomplete_clear_button">Очистить окно поиска</string>
+    <string name="places_autocomplete_label">Выбор места</string>
+    <string name="places_autocomplete_no_results_for_query">По запросу \"%1$s\" ничего не найдено.</string>
+    <string name="places_autocomplete_search_hint">Поиск места</string>
+    <string name="places_cancel">Отмена</string>
+    <string name="places_powered_by_google">Технологии Google</string>
+    <string name="places_search_error">Не удалось загрузить результаты поиска.</string>
+    <string name="places_try_again">Повторить</string>
     <string msgid="5941395253238309765" name="range_end">"Конец диапазона"</string>
     <string msgid="7097486360902471446" name="range_start">"Начало диапазона"</string>
     <string msgid="6420018528474762666" name="search_bar_search">"Строка поиска"</string>

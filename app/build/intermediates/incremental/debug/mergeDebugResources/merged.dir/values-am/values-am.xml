@@ -105,6 +105,14 @@
     <string msgid="6610465462668679431" name="not_selected">"ያልተመረጡ"</string>
     <string msgid="875452955155264703" name="off">"ጠፍቷል"</string>
     <string msgid="8655164131929253426" name="on">"በርቷል"</string>
+    <string name="places_autocomplete_clear_button">ፍለጋ አጽዳ</string>
+    <string name="places_autocomplete_label">ቦታ ይምረጡ</string>
+    <string name="places_autocomplete_no_results_for_query">ምንም የ%1$s ውጤቶች የሉም</string>
+    <string name="places_autocomplete_search_hint">ቦታ ይፈልጉ</string>
+    <string name="places_cancel">ይቅር</string>
+    <string name="places_powered_by_google">በGoogle የተጎላበተ</string>
+    <string name="places_search_error">የፍለጋ ውጤቶችን መጫን አይቻልም።</string>
+    <string name="places_try_again">እንደገና ሞክር</string>
     <string msgid="5941395253238309765" name="range_end">"የክልል መጨረሻ"</string>
     <string msgid="7097486360902471446" name="range_start">"የክልል መጀመሪያ"</string>
     <string msgid="6420018528474762666" name="search_bar_search">"ፍለጋ"</string>

@@ -105,6 +105,14 @@
     <string msgid="6610465462668679431" name="not_selected">"Тандалган жок"</string>
     <string msgid="875452955155264703" name="off">"Өчүк"</string>
     <string msgid="8655164131929253426" name="on">"Күйүк"</string>
+    <string name="places_autocomplete_clear_button">Издөө тилкесин тазалоо</string>
+    <string name="places_autocomplete_label">Жер тандаңыз</string>
+    <string name="places_autocomplete_no_results_for_query">%1$s боюнча натыйжалар жок</string>
+    <string name="places_autocomplete_search_hint">Жер издөө</string>
+    <string name="places_cancel">Жок</string>
+    <string name="places_powered_by_google">Google технологиялары</string>
+    <string name="places_search_error">Издөө жыйынтыктары жүктөлбөй жатат.</string>
+    <string name="places_try_again">Кайталоо</string>
     <string msgid="5941395253238309765" name="range_end">"Диапазондун аягы"</string>
     <string msgid="7097486360902471446" name="range_start">"Диапазондун башы"</string>
     <string msgid="6420018528474762666" name="search_bar_search">"Издөө"</string>

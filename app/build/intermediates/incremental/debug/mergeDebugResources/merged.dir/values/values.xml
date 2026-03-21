@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:ns1="urn:oasis:names:tc:xliff:document:1.2" xmlns:ns2="http://schemas.android.com/tools">
+    <attr format="reference" name="cardViewStyle"/>
+    <attr format="reference" name="coordinatorLayoutStyle"/>
     <attr format="reference" name="drawerArrowStyle"/>
     <attr format="dimension" name="height"/>
     <attr format="enum" name="implementationMode">
@@ -46,6 +48,10 @@
     <color name="button_material_light">#ffd6d7d7</color>
     <color name="call_notification_answer_color">#1d873b</color>
     <color name="call_notification_decline_color">#d93025</color>
+    <color name="cardview_dark_background">#FF424242</color>
+    <color name="cardview_light_background">#FFFFFFFF</color>
+    <color name="cardview_shadow_end_color">#03000000</color>
+    <color name="cardview_shadow_start_color">#37000000</color>
     <color name="common_google_signin_btn_text_dark_default">@android:color/white</color>
     <color name="common_google_signin_btn_text_dark_disabled">#1F000000</color>
     <color name="common_google_signin_btn_text_dark_focused">@android:color/black</color>
@@ -78,6 +84,33 @@
     <color name="material_grey_900">#ff212121</color>
     <color name="notification_action_color_filter">#ffffffff</color>
     <color name="notification_icon_bg_color">#ff9e9e9e</color>
+    <color name="places_autocomplete_error_button">
+    @color/quantum_googblue500
+  </color>
+    <color name="places_autocomplete_error_message">@color/quantum_grey600</color>
+    <color name="places_autocomplete_fullscreen_background">#F1F1F1</color>
+    <color name="places_autocomplete_list_background">
+    @color/quantum_grey100
+  </color>
+    <color name="places_autocomplete_prediction_primary_text">
+    @color/quantum_grey900
+  </color>
+    <color name="places_autocomplete_prediction_primary_text_highlight">
+    @color/quantum_grey700
+  </color>
+    <color name="places_autocomplete_prediction_secondary_text">
+    @color/quantum_grey700
+  </color>
+    <color name="places_autocomplete_progress_tint">#4184F3</color>
+    <color name="places_autocomplete_search_hint">@color/quantum_grey600</color>
+    <color name="places_autocomplete_search_text">@color/quantum_grey900</color>
+    <color name="places_autocomplete_separator">#1F000000</color>
+    <color name="places_text_black_alpha_26">#42010000</color>
+    <color name="places_text_black_alpha_87">#DE000000</color>
+    <color name="places_text_white_alpha_26">#42FFFFFF</color>
+    <color name="places_text_white_alpha_87">#DEFFFFFF</color>
+    <color name="places_ui_default_primary">@color/quantum_grey100</color>
+    <color name="places_ui_default_primary_dark">@color/quantum_grey700</color>
     <color name="primary_dark_material_dark">@android:color/black</color>
     <color name="primary_dark_material_light">@color/material_grey_600</color>
     <color name="primary_material_dark">@color/material_grey_900</color>
@@ -86,6 +119,349 @@
     <color name="primary_text_default_material_light">#de000000</color>
     <color name="primary_text_disabled_material_dark">#4Dffffff</color>
     <color name="primary_text_disabled_material_light">#39000000</color>
+    <color name="quantum_amber100">#ffecb3</color>
+    <color name="quantum_amber200">#ffe082</color>
+    <color name="quantum_amber300">#ffd54f</color>
+    <color name="quantum_amber400">#ffca28</color>
+    <color name="quantum_amber50">#fff8e1</color>
+    <color name="quantum_amber500">#ffc107</color>
+    <color name="quantum_amber600">#ffb300</color>
+    <color name="quantum_amber700">#ffa000</color>
+    <color name="quantum_amber800">#ff8f00</color>
+    <color name="quantum_amber900">#ff6f00</color>
+    <color name="quantum_amberA100">#ffe57f</color>
+    <color name="quantum_amberA200">#ffd740</color>
+    <color name="quantum_amberA400">#ffc400</color>
+    <color name="quantum_amberA700">#ffab00</color>
+    <color name="quantum_black_100">#000000</color>
+    <color name="quantum_black_divider">#1f000000</color>
+    <color name="quantum_black_hint_text">#61000000</color>
+    <color name="quantum_black_secondary_text">#89000000</color>
+    <color name="quantum_black_text">#dd000000</color>
+    <color name="quantum_bluegrey100">#cfd8dc</color>
+    <color name="quantum_bluegrey200">#b0bec5</color>
+    <color name="quantum_bluegrey300">#90a4ae</color>
+    <color name="quantum_bluegrey400">#78909c</color>
+    <color name="quantum_bluegrey50">#eceff1</color>
+    <color name="quantum_bluegrey500">#607d8b</color>
+    <color name="quantum_bluegrey600">#546e7a</color>
+    <color name="quantum_bluegrey700">#455a64</color>
+    <color name="quantum_bluegrey800">#37474f</color>
+    <color name="quantum_bluegrey900">#263238</color>
+    <color name="quantum_bluegrey950">#21272b</color>
+    <color name="quantum_brown">@color/quantum_brown500</color>
+    <color name="quantum_brown100">#d7ccc8</color>
+    <color name="quantum_brown200">#bcaaa4</color>
+    <color name="quantum_brown300">#a1887f</color>
+    <color name="quantum_brown400">#8d6e63</color>
+    <color name="quantum_brown50">#efebe9</color>
+    <color name="quantum_brown500">#795548</color>
+    <color name="quantum_brown600">#6d4c41</color>
+    <color name="quantum_brown700">#5d4037</color>
+    <color name="quantum_brown800">#4e342e</color>
+    <color name="quantum_brown900">#3e2723</color>
+    <color name="quantum_cyan">@color/quantum_cyan500</color>
+    <color name="quantum_cyan100">#b2ebf2</color>
+    <color name="quantum_cyan200">#80deea</color>
+    <color name="quantum_cyan300">#4dd0e1</color>
+    <color name="quantum_cyan400">#26c6da</color>
+    <color name="quantum_cyan50">#e0f7fa</color>
+    <color name="quantum_cyan500">#00bcd4</color>
+    <color name="quantum_cyan600">#00acc1</color>
+    <color name="quantum_cyan700">#0097a7</color>
+    <color name="quantum_cyan800">#00838f</color>
+    <color name="quantum_cyan900">#006064</color>
+    <color name="quantum_cyanA100">#84ffff</color>
+    <color name="quantum_cyanA200">#18ffff</color>
+    <color name="quantum_cyanA400">#00e5ff</color>
+    <color name="quantum_cyanA700">#00b8d4</color>
+    <color name="quantum_deeporange">@color/quantum_deeporange500</color>
+    <color name="quantum_deeporange100">#ffccbc</color>
+    <color name="quantum_deeporange200">#ffab91</color>
+    <color name="quantum_deeporange300">#ff8a65</color>
+    <color name="quantum_deeporange400">#ff7043</color>
+    <color name="quantum_deeporange50">#fbe9e7</color>
+    <color name="quantum_deeporange500">#ff5722</color>
+    <color name="quantum_deeporange600">#f4511e</color>
+    <color name="quantum_deeporange700">#e64a19</color>
+    <color name="quantum_deeporange800">#d84315</color>
+    <color name="quantum_deeporange900">#bf360c</color>
+    <color name="quantum_deeporangeA100">#ff9e80</color>
+    <color name="quantum_deeporangeA200">#ff6e40</color>
+    <color name="quantum_deeporangeA400">#ff3d00</color>
+    <color name="quantum_deeporangeA700">#dd2c00</color>
+    <color name="quantum_deeppurple">@color/quantum_deeppurple500</color>
+    <color name="quantum_deeppurple100">#d1c4e9</color>
+    <color name="quantum_deeppurple200">#b39ddb</color>
+    <color name="quantum_deeppurple300">#9575cd</color>
+    <color name="quantum_deeppurple400">#7e57c2</color>
+    <color name="quantum_deeppurple50">#ede7f6</color>
+    <color name="quantum_deeppurple500">#673ab7</color>
+    <color name="quantum_deeppurple600">#5e35b1</color>
+    <color name="quantum_deeppurple700">#512da8</color>
+    <color name="quantum_deeppurple800">#4527a0</color>
+    <color name="quantum_deeppurple900">#311b92</color>
+    <color name="quantum_deeppurpleA100">#b388ff</color>
+    <color name="quantum_deeppurpleA200">#7c4dff</color>
+    <color name="quantum_deeppurpleA400">#651fff</color>
+    <color name="quantum_deeppurpleA700">#6200ea</color>
+    <color name="quantum_error_dark">#ff6e6e</color>
+    <color name="quantum_error_light">#d50000</color>
+    <color name="quantum_googblue">@color/quantum_googblue500</color>
+    <color name="quantum_googblue100">#c6dafc</color>
+    <color name="quantum_googblue200">#a1c2fa</color>
+    <color name="quantum_googblue300">#7baaf7</color>
+    <color name="quantum_googblue400">#5e97f6</color>
+    <color name="quantum_googblue50">#e8f0fe</color>
+    <color name="quantum_googblue500">#4285f4</color>
+    <color name="quantum_googblue600">#3b78e7</color>
+    <color name="quantum_googblue700">#3367d6</color>
+    <color name="quantum_googblue800">#2a56c6</color>
+    <color name="quantum_googblue900">#1c3aa9</color>
+    <color name="quantum_googblueA100">#82b1ff</color>
+    <color name="quantum_googblueA200">#448aff</color>
+    <color name="quantum_googblueA400">#2979ff</color>
+    <color name="quantum_googblueA700">#2962ff</color>
+    <color name="quantum_googgreen">@color/quantum_googgreen500</color>
+    <color name="quantum_googgreen100">#b7e1cd</color>
+    <color name="quantum_googgreen200">#87ceac</color>
+    <color name="quantum_googgreen300">#57bb8a</color>
+    <color name="quantum_googgreen400">#33ac71</color>
+    <color name="quantum_googgreen50">#e2f3eb</color>
+    <color name="quantum_googgreen500">#0f9d58</color>
+    <color name="quantum_googgreen600">#0d904f</color>
+    <color name="quantum_googgreen700">#0b8043</color>
+    <color name="quantum_googgreen800">#097138</color>
+    <color name="quantum_googgreen900">#055524</color>
+    <color name="quantum_googgreenA100">#b9f6ca</color>
+    <color name="quantum_googgreenA200">#69f0ae</color>
+    <color name="quantum_googgreenA400">#00e676</color>
+    <color name="quantum_googgreenA700">#00c853</color>
+    <color name="quantum_googred">@color/quantum_googred500</color>
+    <color name="quantum_googred100">#f4c7c3</color>
+    <color name="quantum_googred200">#eda29b</color>
+    <color name="quantum_googred300">#e67c73</color>
+    <color name="quantum_googred400">#e06055</color>
+    <color name="quantum_googred50">#fbe9e7</color>
+    <color name="quantum_googred500">#db4437</color>
+    <color name="quantum_googred600">#d23f31</color>
+    <color name="quantum_googred700">#c53929</color>
+    <color name="quantum_googred800">#b93221</color>
+    <color name="quantum_googred900">#a52714</color>
+    <color name="quantum_googredA100">#ff8a80</color>
+    <color name="quantum_googredA200">#ff5252</color>
+    <color name="quantum_googredA400">#ff1744</color>
+    <color name="quantum_googredA700">#d50000</color>
+    <color name="quantum_googyellow">@color/quantum_googyellow500</color>
+    <color name="quantum_googyellow100">#fce8b2</color>
+    <color name="quantum_googyellow200">#fada80</color>
+    <color name="quantum_googyellow300">#f7cb4d</color>
+    <color name="quantum_googyellow400">#f6bf26</color>
+    <color name="quantum_googyellow50">#fef6e0</color>
+    <color name="quantum_googyellow500">#f4b400</color>
+    <color name="quantum_googyellow600">#f2a600</color>
+    <color name="quantum_googyellow700">#f09300</color>
+    <color name="quantum_googyellow800">#ee8100</color>
+    <color name="quantum_googyellow900">#ea6100</color>
+    <color name="quantum_googyellowA100">#ffde80</color>
+    <color name="quantum_googyellowA200">#ffcd40</color>
+    <color name="quantum_googyellowA400">#ffbc00</color>
+    <color name="quantum_googyellowA700">#ff9e00</color>
+    <color name="quantum_grey">@color/quantum_grey500</color>
+    <color name="quantum_grey100">#f5f5f5</color>
+    <color name="quantum_grey200">#eeeeee</color>
+    <color name="quantum_grey300">#e0e0e0</color>
+    <color name="quantum_grey400">#bdbdbd</color>
+    <color name="quantum_grey50">#fafafa</color>
+    <color name="quantum_grey500">#9e9e9e</color>
+    <color name="quantum_grey600">#757575</color>
+    <color name="quantum_grey700">#616161</color>
+    <color name="quantum_grey800">#424242</color>
+    <color name="quantum_grey900">#212121</color>
+    <color name="quantum_greyblack1000">#000000</color>
+    <color name="quantum_greywhite1000">#ffffff</color>
+    <color name="quantum_indigo">@color/quantum_indigo500</color>
+    <color name="quantum_indigo100">#c5cae9</color>
+    <color name="quantum_indigo200">#9fa8da</color>
+    <color name="quantum_indigo300">#7986cb</color>
+    <color name="quantum_indigo400">#5c6bc0</color>
+    <color name="quantum_indigo50">#e8eaf6</color>
+    <color name="quantum_indigo500">#3f51b5</color>
+    <color name="quantum_indigo600">#3949ab</color>
+    <color name="quantum_indigo700">#303f9f</color>
+    <color name="quantum_indigo800">#283593</color>
+    <color name="quantum_indigo900">#1a237e</color>
+    <color name="quantum_indigoA100">#8c9eff</color>
+    <color name="quantum_indigoA200">#536dfe</color>
+    <color name="quantum_indigoA400">#3d5afe</color>
+    <color name="quantum_indigoA700">#304ffe</color>
+    <color name="quantum_lightblue">@color/quantum_lightblue500</color>
+    <color name="quantum_lightblue100">#b3e5fc</color>
+    <color name="quantum_lightblue200">#81d4fa</color>
+    <color name="quantum_lightblue300">#4fc3f7</color>
+    <color name="quantum_lightblue400">#29b6f6</color>
+    <color name="quantum_lightblue50">#e1f5fe</color>
+    <color name="quantum_lightblue500">#03a9f4</color>
+    <color name="quantum_lightblue600">#039be5</color>
+    <color name="quantum_lightblue700">#0288d1</color>
+    <color name="quantum_lightblue800">#0277bd</color>
+    <color name="quantum_lightblue900">#01579b</color>
+    <color name="quantum_lightblueA100">#80d8ff</color>
+    <color name="quantum_lightblueA200">#40c4ff</color>
+    <color name="quantum_lightblueA400">#00b0ff</color>
+    <color name="quantum_lightblueA700">#0091ea</color>
+    <color name="quantum_lightgreen">@color/quantum_lightgreen500</color>
+    <color name="quantum_lightgreen100">#dcedc8</color>
+    <color name="quantum_lightgreen200">#c5e1a5</color>
+    <color name="quantum_lightgreen300">#aed581</color>
+    <color name="quantum_lightgreen400">#9ccc65</color>
+    <color name="quantum_lightgreen50">#f1f8e9</color>
+    <color name="quantum_lightgreen500">#8bc34a</color>
+    <color name="quantum_lightgreen600">#7cb342</color>
+    <color name="quantum_lightgreen700">#689f38</color>
+    <color name="quantum_lightgreen800">#558b2f</color>
+    <color name="quantum_lightgreen900">#33691e</color>
+    <color name="quantum_lightgreenA100">#ccff90</color>
+    <color name="quantum_lightgreenA200">#b2ff59</color>
+    <color name="quantum_lightgreenA400">#76ff03</color>
+    <color name="quantum_lightgreenA700">#64dd17</color>
+    <color name="quantum_lime">@color/quantum_lime500</color>
+    <color name="quantum_lime100">#f0f4c3</color>
+    <color name="quantum_lime200">#e6ee9c</color>
+    <color name="quantum_lime300">#dce775</color>
+    <color name="quantum_lime400">#d4e157</color>
+    <color name="quantum_lime50">#f9fbe7</color>
+    <color name="quantum_lime500">#cddc39</color>
+    <color name="quantum_lime600">#c0ca33</color>
+    <color name="quantum_lime700">#afb42b</color>
+    <color name="quantum_lime800">#9e9d24</color>
+    <color name="quantum_lime900">#827717</color>
+    <color name="quantum_limeA100">#f4ff81</color>
+    <color name="quantum_limeA200">#eeff41</color>
+    <color name="quantum_limeA400">#c6ff00</color>
+    <color name="quantum_limeA700">#aeea00</color>
+    <color name="quantum_orange">@color/quantum_orange500</color>
+    <color name="quantum_orange100">#ffe0b2</color>
+    <color name="quantum_orange200">#ffcc80</color>
+    <color name="quantum_orange300">#ffb74d</color>
+    <color name="quantum_orange400">#ffa726</color>
+    <color name="quantum_orange50">#fff3e0</color>
+    <color name="quantum_orange500">#ff9800</color>
+    <color name="quantum_orange600">#fb8c00</color>
+    <color name="quantum_orange700">#f57c00</color>
+    <color name="quantum_orange800">#ef6c00</color>
+    <color name="quantum_orange900">#e65100</color>
+    <color name="quantum_orangeA100">#ffd180</color>
+    <color name="quantum_orangeA200">#ffab40</color>
+    <color name="quantum_orangeA400">#ff9100</color>
+    <color name="quantum_orangeA700">#ff6d00</color>
+    <color name="quantum_pink">@color/quantum_pink500</color>
+    <color name="quantum_pink100">#f8bbd0</color>
+    <color name="quantum_pink200">#f48fb1</color>
+    <color name="quantum_pink300">#f06292</color>
+    <color name="quantum_pink400">#ec407a</color>
+    <color name="quantum_pink50">#fce4ec</color>
+    <color name="quantum_pink500">#e91e63</color>
+    <color name="quantum_pink600">#d81b60</color>
+    <color name="quantum_pink700">#c2185b</color>
+    <color name="quantum_pink800">#ad1457</color>
+    <color name="quantum_pink900">#880e4f</color>
+    <color name="quantum_pinkA100">#ff80ab</color>
+    <color name="quantum_pinkA200">#ff4081</color>
+    <color name="quantum_pinkA400">#f50057</color>
+    <color name="quantum_pinkA700">#c51162</color>
+    <color name="quantum_purple">@color/quantum_purple500</color>
+    <color name="quantum_purple100">#e1bee7</color>
+    <color name="quantum_purple200">#ce93d8</color>
+    <color name="quantum_purple300">#ba68c8</color>
+    <color name="quantum_purple400">#ab47bc</color>
+    <color name="quantum_purple50">#f3e5f5</color>
+    <color name="quantum_purple500">#9c27b0</color>
+    <color name="quantum_purple600">#8e24aa</color>
+    <color name="quantum_purple700">#7b1fa2</color>
+    <color name="quantum_purple800">#6a1b9a</color>
+    <color name="quantum_purple900">#4a148c</color>
+    <color name="quantum_purpleA100">#ea80fc</color>
+    <color name="quantum_purpleA200">#e040fb</color>
+    <color name="quantum_purpleA400">#d500f9</color>
+    <color name="quantum_purpleA700">#aa00ff</color>
+    <color name="quantum_teal">@color/quantum_teal500</color>
+    <color name="quantum_teal100">#b2dfdb</color>
+    <color name="quantum_teal200">#80cbc4</color>
+    <color name="quantum_teal300">#4db6ac</color>
+    <color name="quantum_teal400">#26a69a</color>
+    <color name="quantum_teal50">#e0f2f1</color>
+    <color name="quantum_teal500">#009688</color>
+    <color name="quantum_teal600">#00897b</color>
+    <color name="quantum_teal700">#00796b</color>
+    <color name="quantum_teal800">#00695c</color>
+    <color name="quantum_teal900">#004d40</color>
+    <color name="quantum_tealA100">#a7ffeb</color>
+    <color name="quantum_tealA200">#64ffda</color>
+    <color name="quantum_tealA400">#1de9b6</color>
+    <color name="quantum_tealA700">#00bfa5</color>
+    <color name="quantum_vanillablue100">#bbdefb</color>
+    <color name="quantum_vanillablue200">#90caf9</color>
+    <color name="quantum_vanillablue300">#64b5f6</color>
+    <color name="quantum_vanillablue400">#42a5f5</color>
+    <color name="quantum_vanillablue50">#e3f2fd</color>
+    <color name="quantum_vanillablue500">#2196f3</color>
+    <color name="quantum_vanillablue600">#1e88e5</color>
+    <color name="quantum_vanillablue700">#1976d2</color>
+    <color name="quantum_vanillablue800">#1565c0</color>
+    <color name="quantum_vanillablue900">#0d47a1</color>
+    <color name="quantum_vanillablueA100">#82b1ff</color>
+    <color name="quantum_vanillablueA200">#448aff</color>
+    <color name="quantum_vanillablueA400">#2979ff</color>
+    <color name="quantum_vanillablueA700">#2962ff</color>
+    <color name="quantum_vanillagreen100">#c8e6c9</color>
+    <color name="quantum_vanillagreen200">#a5d6a7</color>
+    <color name="quantum_vanillagreen300">#81c784</color>
+    <color name="quantum_vanillagreen400">#66bb6a</color>
+    <color name="quantum_vanillagreen50">#e8f5e9</color>
+    <color name="quantum_vanillagreen500">#4caf50</color>
+    <color name="quantum_vanillagreen600">#43a047</color>
+    <color name="quantum_vanillagreen700">#388e3c</color>
+    <color name="quantum_vanillagreen800">#2e7d32</color>
+    <color name="quantum_vanillagreen900">#1b5e20</color>
+    <color name="quantum_vanillagreenA100">#b9f6ca</color>
+    <color name="quantum_vanillagreenA200">#69f0ae</color>
+    <color name="quantum_vanillagreenA400">#00e676</color>
+    <color name="quantum_vanillagreenA700">#00c853</color>
+    <color name="quantum_vanillared100">#ffcdd2</color>
+    <color name="quantum_vanillared200">#ef9a9a</color>
+    <color name="quantum_vanillared300">#e57373</color>
+    <color name="quantum_vanillared400">#ef5350</color>
+    <color name="quantum_vanillared50">#ffebee</color>
+    <color name="quantum_vanillared500">#f44336</color>
+    <color name="quantum_vanillared600">#e53935</color>
+    <color name="quantum_vanillared700">#d32f2f</color>
+    <color name="quantum_vanillared800">#c62828</color>
+    <color name="quantum_vanillared900">#b71c1c</color>
+    <color name="quantum_vanillaredA100">#ff8a80</color>
+    <color name="quantum_vanillaredA200">#ff5252</color>
+    <color name="quantum_vanillaredA400">#ff1744</color>
+    <color name="quantum_vanillaredA700">#d50000</color>
+    <color name="quantum_white_100">#ffffff</color>
+    <color name="quantum_white_divider">#1fffffff</color>
+    <color name="quantum_white_hint_text">#80ffffff</color>
+    <color name="quantum_white_secondary_text">#b3ffffff</color>
+    <color name="quantum_white_text">#ffffff</color>
+    <color name="quantum_yellow">@color/quantum_yellow500</color>
+    <color name="quantum_yellow100">#fff9c4</color>
+    <color name="quantum_yellow200">#fff59d</color>
+    <color name="quantum_yellow300">#fff176</color>
+    <color name="quantum_yellow400">#ffee58</color>
+    <color name="quantum_yellow50">#fffde7</color>
+    <color name="quantum_yellow500">#ffeb3b</color>
+    <color name="quantum_yellow600">#fdd835</color>
+    <color name="quantum_yellow700">#fbc02d</color>
+    <color name="quantum_yellow800">#f9a825</color>
+    <color name="quantum_yellow900">#f57f17</color>
+    <color name="quantum_yellowA100">#ffff8d</color>
+    <color name="quantum_yellowA200">#ffff00</color>
+    <color name="quantum_yellowA400">#ffea00</color>
+    <color name="quantum_yellowA700">#ffd600</color>
     <color name="ripple_material_dark">#33ffffff</color>
     <color name="ripple_material_light">#1f000000</color>
     <color name="secondary_text_default_material_dark">#b3ffffff</color>
@@ -178,6 +554,9 @@
     <dimen name="abc_text_size_title_material_toolbar">20dp</dimen>
     <dimen name="browser_actions_context_menu_max_width">500dp</dimen>
     <dimen name="browser_actions_context_menu_min_padding">20dp</dimen>
+    <dimen name="cardview_compat_inset_shadow">1dp</dimen>
+    <dimen name="cardview_default_elevation">2dp</dimen>
+    <dimen name="cardview_default_radius">2dp</dimen>
     <dimen name="compat_button_inset_horizontal_material">4dp</dimen>
     <dimen name="compat_button_inset_vertical_material">6dp</dimen>
     <dimen name="compat_button_padding_horizontal_material">8dp</dimen>
@@ -187,6 +566,9 @@
     <dimen name="compat_notification_large_icon_max_width">320dp</dimen>
     <item format="float" name="disabled_alpha_material_dark" type="dimen">0.30</item>
     <item format="float" name="disabled_alpha_material_light" type="dimen">0.26</item>
+    <dimen name="fastscroll_default_thickness">8dp</dimen>
+    <dimen name="fastscroll_margin">0dp</dimen>
+    <dimen name="fastscroll_minimum_range">50dp</dimen>
     <item format="float" name="highlight_alpha_material_colored" type="dimen">0.26</item>
     <item format="float" name="highlight_alpha_material_dark" type="dimen">0.20</item>
     <item format="float" name="highlight_alpha_material_light" type="dimen">0.12</item>
@@ -194,6 +576,9 @@
     <item format="float" name="hint_alpha_material_light" type="dimen">0.38</item>
     <item format="float" name="hint_pressed_alpha_material_dark" type="dimen">0.70</item>
     <item format="float" name="hint_pressed_alpha_material_light" type="dimen">0.54</item>
+    <dimen name="item_touch_helper_max_drag_scroll_per_frame">20dp</dimen>
+    <dimen name="item_touch_helper_swipe_escape_max_velocity">800dp</dimen>
+    <dimen name="item_touch_helper_swipe_escape_velocity">120dp</dimen>
     <dimen name="notification_action_icon_size">32dp</dimen>
     <dimen name="notification_action_text_size">13sp</dimen>
     <dimen name="notification_big_circle_margin">12dp</dimen>
@@ -209,6 +594,20 @@
     <dimen name="notification_subtext_size">13sp</dimen>
     <dimen name="notification_top_pad">10dp</dimen>
     <dimen name="notification_top_pad_large_text">5dp</dimen>
+    <dimen name="places_autocomplete_button_padding">16dp</dimen>
+    <dimen name="places_autocomplete_overlay_padding">8dp</dimen>
+    <dimen name="places_autocomplete_powered_by_google_height">40dp</dimen>
+    <dimen name="places_autocomplete_prediction_height">72dp</dimen>
+    <dimen name="places_autocomplete_prediction_primary_text">16sp</dimen>
+    <dimen name="places_autocomplete_prediction_secondary_text">14sp</dimen>
+    <dimen name="places_autocomplete_progress_horizontal_margin">16dp</dimen>
+    <dimen name="places_autocomplete_progress_size">24dp</dimen>
+    <dimen name="places_autocomplete_search_bar_button_padding">12dp</dimen>
+    <dimen name="places_autocomplete_search_bar_margin">68dp</dimen>
+    <dimen name="places_autocomplete_search_bar_padding">4dp</dimen>
+    <dimen name="places_autocomplete_search_input_padding">16dp</dimen>
+    <dimen name="places_autocomplete_search_input_text">20sp</dimen>
+    <dimen name="places_autocomplete_vertical_dropdown">8dp</dimen>
     <dimen name="tooltip_corner_radius">2dp</dimen>
     <dimen name="tooltip_horizontal_padding">16dp</dimen>
     <dimen name="tooltip_margin">8dp</dimen>
@@ -263,6 +662,7 @@
     <item name="home" type="id"/>
     <item name="inspection_slot_table_set" type="id"/>
     <item name="is_pooling_container_tag" type="id"/>
+    <item name="item_touch_helper_previous_elevation" type="id"/>
     <item name="line1" type="id"/>
     <item name="line3" type="id"/>
     <item name="maps_compose_nodraw_container_view" type="id"/>
@@ -419,6 +819,14 @@
     <string name="not_selected">Not selected</string>
     <string name="off">Off</string>
     <string name="on">On</string>
+    <string name="places_autocomplete_clear_button">Clear search</string>
+    <string name="places_autocomplete_label">Pick a place</string>
+    <string name="places_autocomplete_no_results_for_query">No results for <ns1:g example="pizza" id="query">%1$s</ns1:g></string>
+    <string name="places_autocomplete_search_hint">Search a place</string>
+    <string name="places_cancel">Cancel</string>
+    <string name="places_powered_by_google">Powered by Google</string>
+    <string name="places_search_error">Can\'t load search results.</string>
+    <string name="places_try_again">Try again</string>
     <string name="project_id" translatable="false">women-safety-59787</string>
     <string name="range_end">"Range end"</string>
     <string name="range_start">"Range start"</string>
@@ -470,6 +878,13 @@
     <style name="Base.Animation.AppCompat.Tooltip" parent="android:Animation">
         <item name="android:windowEnterAnimation">@anim/abc_tooltip_enter</item>
         <item name="android:windowExitAnimation">@anim/abc_tooltip_exit</item>
+    </style>
+    <style name="Base.CardView" parent="android:Widget">
+        <item name="cardCornerRadius">@dimen/cardview_default_radius</item>
+        <item name="cardElevation">@dimen/cardview_default_elevation</item>
+        <item name="cardMaxElevation">@dimen/cardview_default_elevation</item>
+        <item name="cardUseCompatPadding">false</item>
+        <item name="cardPreventCornerOverlap">true</item>
     </style>
     <style name="Base.DialogWindowTitle.AppCompat" parent="android:Widget">
         <item name="android:maxLines">1</item>
@@ -1517,6 +1932,14 @@
         <item name="android:minWidth">56dp</item>
         <item name="android:scaleType">center</item>
     </style>
+    <style name="CardView" parent="Base.CardView">
+    </style>
+    <style name="CardView.Dark">
+        <item name="cardBackgroundColor">@color/cardview_dark_background</item>
+    </style>
+    <style name="CardView.Light">
+        <item name="cardBackgroundColor">@color/cardview_light_background</item>
+    </style>
     <style name="DialogWindowTheme">
         <item name="android:windowClipToOutline">false</item>
     </style>
@@ -1527,6 +1950,40 @@
         <item name="android:windowClipToOutline">false</item>
         <item name="android:dialogTheme">@style/FloatingDialogTheme</item>
     </style>
+    <style name="PlacesAutocompleteBase" parent="@style/Theme.AppCompat.Light.NoActionBar">
+<item name="colorPrimary">@color/places_ui_default_primary</item>
+<item name="colorPrimaryDark">@color/places_ui_default_primary_dark</item>
+<item name="android:colorBackground">
+      @color/places_autocomplete_list_background
+    </item>
+</style>
+    <style name="PlacesAutocompleteErrorButtonText" parent="@android:style/TextAppearance.Medium">
+<item name="android:textSize">14sp</item>
+<item name="android:textColor">
+      @color/places_autocomplete_error_button
+    </item>
+</style>
+    <style name="PlacesAutocompleteErrorMessageText" parent="@android:style/TextAppearance.Medium">
+<item name="android:textSize">16sp</item>
+<item name="android:textColor">
+      @color/places_autocomplete_error_message
+    </item>
+</style>
+    <style name="PlacesAutocompleteFullscreen" parent="@style/PlacesAutocompleteBase">
+<item name="android:windowBackground">
+      @color/places_autocomplete_fullscreen_background
+    </item>
+<item name="colorPrimary">@color/places_ui_default_primary</item>
+<item name="colorPrimaryDark">@color/places_ui_default_primary_dark</item>
+</style>
+    <style name="PlacesAutocompleteOverlay" parent="@style/PlacesAutocompleteBase">
+<item name="android:windowIsTranslucent">true</item>
+<item name="android:windowBackground">@android:color/transparent</item>
+<item name="android:windowContentOverlay">@null</item>
+<item name="android:windowNoTitle">true</item>
+<item name="android:backgroundDimEnabled">true</item>
+<item name="android:backgroundDimAmount">0.5</item>
+</style>
     <style name="Platform.AppCompat" parent="android:Theme.Holo">
         <item name="android:windowNoTitle">true</item>
         <item name="android:windowActionBar">false</item>
@@ -1954,6 +2411,9 @@
     <style name="Widget.AppCompat.Toolbar.Button.Navigation" parent="Base.Widget.AppCompat.Toolbar.Button.Navigation"/>
     <style name="Widget.Compat.NotificationActionContainer" parent=""/>
     <style name="Widget.Compat.NotificationActionText" parent=""/>
+    <style name="Widget.Support.CoordinatorLayout" parent="android:Widget">
+        <item name="statusBarBackground">#000000</item>
+    </style>
     <declare-styleable name="ActionBar">
         
         <attr name="navigationMode">
@@ -2603,6 +3063,34 @@
         
         <attr format="boolean" name="shortcutMatchRequired"/>
     </declare-styleable>
+    <declare-styleable name="CardView">
+        
+        <attr format="color" name="cardBackgroundColor"/>
+        
+        <attr format="dimension" name="cardCornerRadius"/>
+        
+        <attr format="dimension" name="cardElevation"/>
+        
+        <attr format="dimension" name="cardMaxElevation"/>
+        
+        <attr format="boolean" name="cardUseCompatPadding"/>
+        
+        <attr format="boolean" name="cardPreventCornerOverlap"/>
+        
+        <attr format="dimension" name="contentPadding"/>
+        
+        <attr format="dimension" name="contentPaddingLeft"/>
+        
+        <attr format="dimension" name="contentPaddingRight"/>
+        
+        <attr format="dimension" name="contentPaddingTop"/>
+        
+        <attr format="dimension" name="contentPaddingBottom"/>
+        
+        <attr name="android:minWidth"/>
+        
+        <attr name="android:minHeight"/>
+    </declare-styleable>
     <declare-styleable name="ColorStateListItem">
         
         <attr name="android:color"/>
@@ -2639,6 +3127,96 @@
             <!-- Combines the tint and icon color and alpha channels, clamping the
                  result to valid color values. Saturate(S + D) -->
             <enum name="add" value="16"/>
+        </attr>
+    </declare-styleable>
+    <declare-styleable name="CoordinatorLayout">
+        
+        <attr format="reference" name="keylines"/>
+        
+        <attr format="color|reference" name="statusBarBackground"/>
+    </declare-styleable>
+    <declare-styleable name="CoordinatorLayout_Layout">
+        <attr name="android:layout_gravity"/>
+        
+        <attr format="string" name="layout_behavior"/>
+        
+        <attr format="reference" name="layout_anchor"/>
+        
+        <attr format="integer" name="layout_keyline"/>
+
+        
+        <attr name="layout_anchorGravity">
+            <!-- Push object to the top of its container, not changing its size. -->
+            <flag name="top" value="0x30"/>
+            <!-- Push object to the bottom of its container, not changing its size. -->
+            <flag name="bottom" value="0x50"/>
+            <!-- Push object to the left of its container, not changing its size. -->
+            <flag name="left" value="0x03"/>
+            <!-- Push object to the right of its container, not changing its size. -->
+            <flag name="right" value="0x05"/>
+            <!-- Place object in the vertical center of its container, not changing its size. -->
+            <flag name="center_vertical" value="0x10"/>
+            <!-- Grow the vertical size of the object if needed so it completely fills its container. -->
+            <flag name="fill_vertical" value="0x70"/>
+            <!-- Place object in the horizontal center of its container, not changing its size. -->
+            <flag name="center_horizontal" value="0x01"/>
+            <!-- Grow the horizontal size of the object if needed so it completely fills its container. -->
+            <flag name="fill_horizontal" value="0x07"/>
+            <!-- Place the object in the center of its container in both the vertical and horizontal axis, not changing its size. -->
+            <flag name="center" value="0x11"/>
+            <!-- Grow the horizontal and vertical size of the object if needed so it completely fills its container. -->
+            <flag name="fill" value="0x77"/>
+            <!-- Additional option that can be set to have the top and/or bottom edges of
+                 the child clipped to its container's bounds.
+                 The clip will be based on the vertical gravity: a top gravity will clip the bottom
+                 edge, a bottom gravity will clip the top edge, and neither will clip both edges. -->
+            <flag name="clip_vertical" value="0x80"/>
+            <!-- Additional option that can be set to have the left and/or right edges of
+                 the child clipped to its container's bounds.
+                 The clip will be based on the horizontal gravity: a left gravity will clip the right
+                 edge, a right gravity will clip the left edge, and neither will clip both edges. -->
+            <flag name="clip_horizontal" value="0x08"/>
+            <!-- Push object to the beginning of its container, not changing its size. -->
+            <flag name="start" value="0x00800003"/>
+            <!-- Push object to the end of its container, not changing its size. -->
+            <flag name="end" value="0x00800005"/>
+        </attr>
+
+        
+        <attr format="enum" name="layout_insetEdge">
+            <!-- Don't inset. -->
+            <enum name="none" value="0x0"/>
+            <!-- Inset the top edge. -->
+            <enum name="top" value="0x30"/>
+            <!-- Inset the bottom edge. -->
+            <enum name="bottom" value="0x50"/>
+            <!-- Inset the left edge. -->
+            <enum name="left" value="0x03"/>
+            <!-- Inset the right edge. -->
+            <enum name="right" value="0x05"/>
+            <!-- Inset the start edge. -->
+            <enum name="start" value="0x00800003"/>
+            <!-- Inset the end edge. -->
+            <enum name="end" value="0x00800005"/>
+        </attr>
+        
+        <attr name="layout_dodgeInsetEdges">
+            <!-- Don't dodge any edges -->
+            <flag name="none" value="0x0"/>
+            <!-- Dodge the top inset edge. -->
+            <flag name="top" value="0x30"/>
+            <!-- Dodge the bottom inset edge. -->
+            <flag name="bottom" value="0x50"/>
+            <!-- Dodge the left inset edge. -->
+            <flag name="left" value="0x03"/>
+            <!-- Dodge the right inset edge. -->
+            <flag name="right" value="0x05"/>
+            <!-- Dodge the start inset edge. -->
+            <flag name="start" value="0x00800003"/>
+            <!-- Dodge the end inset edge. -->
+            <flag name="end" value="0x00800005"/>
+            <!-- Dodge all the inset edges. -->
+            <flag name="all" value="0x77"/>
         </attr>
     </declare-styleable>
     <declare-styleable name="DrawerArrowToggle">
@@ -3087,6 +3665,26 @@
         <attr format="dimension" name="paddingBottomNoButtons"/>
         
         <attr format="dimension" name="paddingTopNoTitle"/>
+    </declare-styleable>
+    <declare-styleable name="RecyclerView">
+        
+        <attr format="string" name="layoutManager"/>
+
+        
+        
+        
+        <eat-comment/>
+
+        <attr name="android:orientation"/>
+        <attr name="android:descendantFocusability"/>
+        <attr format="integer" name="spanCount"/>
+        <attr format="boolean" name="reverseLayout"/>
+        <attr format="boolean" name="stackFromEnd"/>
+        <attr format="boolean" name="fastScrollEnabled"/>
+        <attr format="reference" name="fastScrollVerticalThumbDrawable"/>
+        <attr format="reference" name="fastScrollVerticalTrackDrawable"/>
+        <attr format="reference" name="fastScrollHorizontalThumbDrawable"/>
+        <attr format="reference" name="fastScrollHorizontalTrackDrawable"/>
     </declare-styleable>
     <declare-styleable name="SearchView">
         

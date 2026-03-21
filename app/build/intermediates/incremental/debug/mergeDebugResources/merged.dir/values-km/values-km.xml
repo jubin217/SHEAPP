@@ -105,6 +105,14 @@
     <string msgid="6610465462668679431" name="not_selected">"មិនបាន​ជ្រើសរើស"</string>
     <string msgid="875452955155264703" name="off">"បិទ"</string>
     <string msgid="8655164131929253426" name="on">"បើក"</string>
+    <string name="places_autocomplete_clear_button">សម្អាត​ការ​ស្វែងរក</string>
+    <string name="places_autocomplete_label">ជ្រើសរើសកន្លែងមួយ</string>
+    <string name="places_autocomplete_no_results_for_query">គ្មានលទ្ធផលសម្រាប់ %1$s</string>
+    <string name="places_autocomplete_search_hint">ស្វែងរកកន្លែង</string>
+    <string name="places_cancel">បោះបង់</string>
+    <string name="places_powered_by_google">ផ្តល់ជូនដោយ Google</string>
+    <string name="places_search_error">មិនអាចផ្ទុក​លទ្ធផលស្វែងរក​បាន​ទេ។</string>
+    <string name="places_try_again">ព្យាយាម​ម្ដងទៀត</string>
     <string msgid="5941395253238309765" name="range_end">"ចំណុចបញ្ចប់"</string>
     <string msgid="7097486360902471446" name="range_start">"ចំណុចចាប់ផ្ដើម"</string>
     <string msgid="6420018528474762666" name="search_bar_search">"ស្វែងរក"</string>

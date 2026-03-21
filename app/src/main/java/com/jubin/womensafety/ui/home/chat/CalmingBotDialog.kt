@@ -40,7 +40,7 @@ fun CalmingBotDialog(
     val isEmergencyActive by emergencyViewModel.isEmergencyActive.collectAsState()
     val scope = rememberCoroutineScope()
     
-    val apiKey = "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"
+    val apiKey = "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"
     val modelId = "zai-org/GLM-5:novita"
     
     val client = remember { 

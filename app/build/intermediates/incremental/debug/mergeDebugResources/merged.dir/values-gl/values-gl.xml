@@ -105,6 +105,14 @@
     <string msgid="6610465462668679431" name="not_selected">"Non seleccionado"</string>
     <string msgid="875452955155264703" name="off">"Desactivado"</string>
     <string msgid="8655164131929253426" name="on">"Activado"</string>
+    <string name="places_autocomplete_clear_button">Borrar busca</string>
+    <string name="places_autocomplete_label">Indica un lugar</string>
+    <string name="places_autocomplete_no_results_for_query">Non se atoparon resultados para %1$s</string>
+    <string name="places_autocomplete_search_hint">Search a place</string>
+    <string name="places_cancel">Cancelar</string>
+    <string name="places_powered_by_google">Con tecnoloxía de Google</string>
+    <string name="places_search_error">Produciuse un erro ao cargar os resultados da busca.</string>
+    <string name="places_try_again">Tentar de novo</string>
     <string msgid="5941395253238309765" name="range_end">"Fin do intervalo"</string>
     <string msgid="7097486360902471446" name="range_start">"Inicio do intervalo"</string>
     <string msgid="6420018528474762666" name="search_bar_search">"Busca"</string>

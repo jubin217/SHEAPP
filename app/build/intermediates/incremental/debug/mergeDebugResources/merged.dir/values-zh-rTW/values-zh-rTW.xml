@@ -105,6 +105,14 @@
     <string msgid="6610465462668679431" name="not_selected">"未選取"</string>
     <string msgid="875452955155264703" name="off">"已關閉"</string>
     <string msgid="8655164131929253426" name="on">"已開啟"</string>
+    <string name="places_autocomplete_clear_button">清除搜尋</string>
+    <string name="places_autocomplete_label">挑選地點</string>
+    <string name="places_autocomplete_no_results_for_query">沒有與「%1$s」相符的搜尋結果</string>
+    <string name="places_autocomplete_search_hint">搜尋地點</string>
+    <string name="places_cancel">取消</string>
+    <string name="places_powered_by_google">Google 技術提供</string>
+    <string name="places_search_error">無法載入搜尋結果。</string>
+    <string name="places_try_again">再試一次</string>
     <string msgid="5941395253238309765" name="range_end">"範圍終點"</string>
     <string msgid="7097486360902471446" name="range_start">"範圍起點"</string>
     <string msgid="6420018528474762666" name="search_bar_search">"搜尋"</string>

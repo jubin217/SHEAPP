@@ -105,6 +105,14 @@
     <string msgid="6610465462668679431" name="not_selected">"Nevybráno"</string>
     <string msgid="875452955155264703" name="off">"Vypnuto"</string>
     <string msgid="8655164131929253426" name="on">"Zapnuto"</string>
+    <string name="places_autocomplete_clear_button">Vymazat vyhledávání</string>
+    <string name="places_autocomplete_label">Vybrat místo</string>
+    <string name="places_autocomplete_no_results_for_query">Žádné výsledky pro dotaz %1$s</string>
+    <string name="places_autocomplete_search_hint">Hledat místo</string>
+    <string name="places_cancel">Zrušit</string>
+    <string name="places_powered_by_google">Používá technologii Google</string>
+    <string name="places_search_error">Výsledky vyhledávání se nepodařilo načíst.</string>
+    <string name="places_try_again">Opakovat</string>
     <string msgid="5941395253238309765" name="range_end">"Konec rozsahu"</string>
     <string msgid="7097486360902471446" name="range_start">"Začátek rozsahu"</string>
     <string msgid="6420018528474762666" name="search_bar_search">"Hledat"</string>

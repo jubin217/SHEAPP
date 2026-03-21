@@ -105,6 +105,14 @@
     <string msgid="6610465462668679431" name="not_selected">"Tanlanmagan"</string>
     <string msgid="875452955155264703" name="off">"Oʻchiq"</string>
     <string msgid="8655164131929253426" name="on">"Yoniq"</string>
+    <string name="places_autocomplete_clear_button">Qidiruv maydonini tozalash</string>
+    <string name="places_autocomplete_label">Joy tanlang</string>
+    <string name="places_autocomplete_no_results_for_query">%1$s – hech narsa topilmadi</string>
+    <string name="places_autocomplete_search_hint">Joy qidirish</string>
+    <string name="places_cancel">Bekor qilish</string>
+    <string name="places_powered_by_google">Google texnologiyalari asosida</string>
+    <string name="places_search_error">Qidiruv natijalari yuklanmadi.</string>
+    <string name="places_try_again">Qaytadan</string>
     <string msgid="5941395253238309765" name="range_end">"Oraliq oxiri"</string>
     <string msgid="7097486360902471446" name="range_start">"Oraliq boshi"</string>
     <string msgid="6420018528474762666" name="search_bar_search">"Qidiruv"</string>

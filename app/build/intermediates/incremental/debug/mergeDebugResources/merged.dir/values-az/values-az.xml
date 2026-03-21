@@ -105,6 +105,14 @@
     <string msgid="6610465462668679431" name="not_selected">"Seçilməyib"</string>
     <string msgid="875452955155264703" name="off">"Deaktiv"</string>
     <string msgid="8655164131929253426" name="on">"Aktiv"</string>
+    <string name="places_autocomplete_clear_button">Axtarışı silin</string>
+    <string name="places_autocomplete_label">Yer seçin</string>
+    <string name="places_autocomplete_no_results_for_query">%1$s üçün nəticə yoxdur</string>
+    <string name="places_autocomplete_search_hint">Məkan axtarın</string>
+    <string name="places_cancel">Ləğv edin</string>
+    <string name="places_powered_by_google">Google tərəfindən dəstəklənir</string>
+    <string name="places_search_error">Axtarış nəticələri yüklənmir.</string>
+    <string name="places_try_again">Yenə cəhd edin</string>
     <string msgid="5941395253238309765" name="range_end">"Sıranın sonu"</string>
     <string msgid="7097486360902471446" name="range_start">"Sıranın başlanğıcı"</string>
     <string msgid="6420018528474762666" name="search_bar_search">"Axtarış"</string>

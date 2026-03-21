@@ -105,6 +105,14 @@
     <string msgid="6610465462668679431" name="not_selected">"არ არის არჩეული"</string>
     <string msgid="875452955155264703" name="off">"გამორთული"</string>
     <string msgid="8655164131929253426" name="on">"ჩართული"</string>
+    <string name="places_autocomplete_clear_button">ძიების გასუფთავება</string>
+    <string name="places_autocomplete_label">აირჩიეთ ადგილი</string>
+    <string name="places_autocomplete_no_results_for_query">მოთხოვნაზე %1$s შედეგები არ არის</string>
+    <string name="places_autocomplete_search_hint">ადგილის ძებნა</string>
+    <string name="places_cancel">გაუქმება</string>
+    <string name="places_powered_by_google">მხარდაჭერილია Google-ის მიერ</string>
+    <string name="places_search_error">ძიების შედეგების ჩატვირთვა ვერ ხერხდება.</string>
+    <string name="places_try_again">ხელახლა ცდა</string>
     <string msgid="5941395253238309765" name="range_end">"დიაპაზონის დასასრული"</string>
     <string msgid="7097486360902471446" name="range_start">"დიაპაზონის დასაწყისი"</string>
     <string msgid="6420018528474762666" name="search_bar_search">"ძიება"</string>

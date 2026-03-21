@@ -1,6 +1,7 @@
-#Sun Mar 01 17:53:43 IST 2026
+#Sat Mar 21 12:07:53 IST 2026
 base.0=C\:\\Users\\JUBIN\\Desktop\\appp\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes.dex
 base.1=C\:\\Users\\JUBIN\\Desktop\\appp\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
+base.10=C\:\\Users\\JUBIN\\Desktop\\appp\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes4.dex
 base.2=C\:\\Users\\JUBIN\\Desktop\\appp\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\11\\classes.dex
 base.3=C\:\\Users\\JUBIN\\Desktop\\appp\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\14\\classes.dex
 base.4=C\:\\Users\\JUBIN\\Desktop\\appp\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\3\\classes.dex
@@ -11,6 +12,7 @@ base.8=C\:\\Users\\JUBIN\\Desktop\\appp\\app\\build\\intermediates\\dex\\debug\\
 base.9=C\:\\Users\\JUBIN\\Desktop\\appp\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes3.dex
 path.0=classes.dex
 path.1=0/classes.dex
+path.10=classes4.dex
 path.2=11/classes.dex
 path.3=14/classes.dex
 path.4=3/classes.dex
@@ -21,6 +23,7 @@ path.8=classes2.dex
 path.9=classes3.dex
 renamed.0=classes.dex
 renamed.1=classes2.dex
+renamed.10=classes11.dex
 renamed.2=classes3.dex
 renamed.3=classes4.dex
 renamed.4=classes5.dex

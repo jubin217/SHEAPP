@@ -105,6 +105,14 @@
     <string msgid="6610465462668679431" name="not_selected">"Seçili değil"</string>
     <string msgid="875452955155264703" name="off">"Kapalı"</string>
     <string msgid="8655164131929253426" name="on">"Açık"</string>
+    <string name="places_autocomplete_clear_button">Aramayı temizle</string>
+    <string name="places_autocomplete_label">Yer seçin</string>
+    <string name="places_autocomplete_no_results_for_query">%1$s için sonuç bulunamadı</string>
+    <string name="places_autocomplete_search_hint">Bir yer arayın</string>
+    <string name="places_cancel">İptal</string>
+    <string name="places_powered_by_google">Google tarafından desteklenmektedir</string>
+    <string name="places_search_error">Arama sonuçları yüklenemiyor.</string>
+    <string name="places_try_again">Tekrar dene</string>
     <string msgid="5941395253238309765" name="range_end">"Aralık sonu"</string>
     <string msgid="7097486360902471446" name="range_start">"Aralık başlangıcı"</string>
     <string msgid="6420018528474762666" name="search_bar_search">"Arama"</string>

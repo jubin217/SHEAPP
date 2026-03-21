@@ -2,6 +2,7 @@ package com.jubin.womensafety.ui.map
 
 import android.annotation.SuppressLint
 import android.location.Location
+import android.util.Log
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
@@ -25,8 +26,15 @@ import com.google.android.gms.maps.CameraUpdateFactory
 import com.google.android.gms.maps.model.BitmapDescriptorFactory
 import com.google.android.gms.maps.model.CameraPosition
 import com.google.android.gms.maps.model.LatLng
+import com.google.gson.Gson
+import com.google.gson.JsonObject
 import com.google.maps.android.compose.*
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.tasks.await
+import kotlinx.coroutines.withContext
+import okhttp3.OkHttpClient
+import okhttp3.Request
+import java.net.URLEncoder
 import kotlin.math.roundToInt
 
 data class Helpline(val name: String, val number: String)
@@ -43,40 +51,30 @@ data class SafePlace(
 fun MapScreen() {
     val context = LocalContext.current
     val fusedLocationClient = remember { LocationServices.getFusedLocationProviderClient(context) }
+    val client = remember { OkHttpClient() }
+    val gson = remember { Gson() }
     
-    var userLocation by remember { mutableStateOf<LatLng?>(null) }
     var nearbyPlaces by remember { mutableStateOf<List<SafePlace>>(emptyList()) }
+    var isSearching by remember { mutableStateOf(false) }
     
     val cameraPositionState = rememberCameraPositionState {
         position = CameraPosition.fromLatLngZoom(LatLng(20.5937, 78.9629), 4f)
     }
 
-    // Load user location and generate mock nearby places
     LaunchedEffect(Unit) {
         try {
             val location = fusedLocationClient.getCurrentLocation(Priority.PRIORITY_HIGH_ACCURACY, null).await()
             location?.let {
                 val userLatLng = LatLng(it.latitude, it.longitude)
-                userLocation = userLatLng
                 cameraPositionState.animate(CameraUpdateFactory.newLatLngZoom(userLatLng, 15f))
                 
-                // Generate Mock Safe Places nearby for demonstration
-                nearbyPlaces = listOf(
-                    SafePlace("Central Police Station", "Police Station", LatLng(it.latitude + 0.005, it.longitude + 0.005)),
-                    SafePlace("St. Mary's Church", "Church", LatLng(it.latitude - 0.003, it.longitude + 0.002)),
-                    SafePlace("City Women's Hostel", "Hostel", LatLng(it.latitude + 0.002, it.longitude - 0.004)),
-                    SafePlace("Holy Spirit Church", "Church", LatLng(it.latitude + 0.006, it.longitude - 0.001)),
-                    SafePlace("District Police HQ", "Police Station", LatLng(it.latitude - 0.005, it.longitude - 0.005)),
-                    SafePlace("Peace Women's Hostel", "Hostel", LatLng(it.latitude - 0.002, it.longitude + 0.006))
-                ).map { place ->
-                    val results = FloatArray(1)
-                    Location.distanceBetween(it.latitude, it.longitude, place.latLng.latitude, place.latLng.longitude, results)
-                    val distKm = (results[0] / 100).roundToInt() / 10.0
-                    place.copy(distance = "$distKm km")
-                }.sortedBy { it.distance }
+                isSearching = true
+                nearbyPlaces = fetchOSMNearbyPlaces(client, gson, it.latitude, it.longitude)
+                isSearching = false
             }
         } catch (e: Exception) {
-            e.printStackTrace()
+            Log.e("MapScreen", "Error: ${e.message}")
+            isSearching = false
         }
     }
 
@@ -84,11 +82,11 @@ fun MapScreen() {
         Helpline("Women Helpline", "1091"),
         Helpline("Police", "100"),
         Helpline("Domestic Abuse", "181"),
-        Helpline("Ambulance", "102")
+        Helpline("Ambulance", "102"),
+        Helpline("Child Helpline", "1098")
     )
 
     Column(modifier = Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
-        // Map Section
         Box(modifier = Modifier.weight(1.2f)) {
             GoogleMap(
                 modifier = Modifier.fillMaxSize(),
@@ -101,17 +99,29 @@ fun MapScreen() {
                         state = MarkerState(position = place.latLng),
                         title = place.name,
                         snippet = "${place.type} - ${place.distance} away",
-                        icon = BitmapDescriptorFactory.defaultMarker(BitmapDescriptorFactory.HUE_AZURE)
+                        icon = BitmapDescriptorFactory.defaultMarker(
+                            when(place.type) {
+                                "Police" -> BitmapDescriptorFactory.HUE_AZURE
+                                "Hospital" -> BitmapDescriptorFactory.HUE_RED
+                                "Worship" -> BitmapDescriptorFactory.HUE_VIOLET
+                                "Hostel" -> BitmapDescriptorFactory.HUE_ORANGE
+                                else -> BitmapDescriptorFactory.HUE_YELLOW
+                            }
+                        )
                     )
                 }
             }
+            
+            if (isSearching) {
+                LinearProgressIndicator(
+                    modifier = Modifier.fillMaxWidth().align(Alignment.TopCenter),
+                    color = MaterialTheme.colorScheme.primary
+                )
+            }
         }
 
-        // Bottom Info Section
         Card(
-            modifier = Modifier
-                .fillMaxWidth()
-                .weight(1f),
+            modifier = Modifier.fillMaxWidth().weight(1f),
             shape = RoundedCornerShape(topStart = 32.dp, topEnd = 32.dp),
             colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
             elevation = CardDefaults.cardElevation(defaultElevation = 16.dp)
@@ -120,7 +130,7 @@ fun MapScreen() {
                 var selectedTab by remember { mutableIntStateOf(0) }
                 TabRow(selectedTabIndex = selectedTab, containerColor = Color.Transparent) {
                     Tab(selected = selectedTab == 0, onClick = { selectedTab = 0 }) {
-                        Text("Nearby Safe Places", modifier = Modifier.padding(12.dp), fontWeight = FontWeight.Bold)
+                        Text("OSM Safe Places", modifier = Modifier.padding(12.dp), fontWeight = FontWeight.Bold)
                     }
                     Tab(selected = selectedTab == 1, onClick = { selectedTab = 1 }) {
                         Text("Helplines", modifier = Modifier.padding(12.dp), fontWeight = FontWeight.Bold)
@@ -131,14 +141,12 @@ fun MapScreen() {
 
                 if (selectedTab == 0) {
                     LazyColumn(modifier = Modifier.fillMaxSize()) {
-                        if (nearbyPlaces.isEmpty()) {
-                            item { Text("Finding safe places near you...", color = Color.Gray, modifier = Modifier.padding(16.dp)) }
+                        if (nearbyPlaces.isEmpty() && !isSearching) {
+                            item { Text("No OSM safe places found nearby.", color = Color.Gray, modifier = Modifier.padding(16.dp)) }
                         }
                         items(nearbyPlaces) { place ->
                             Row(
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .padding(vertical = 12.dp),
+                                modifier = Modifier.fillMaxWidth().padding(vertical = 12.dp),
                                 verticalAlignment = Alignment.CenterVertically
                             ) {
                                 Surface(
@@ -146,12 +154,7 @@ fun MapScreen() {
                                     shape = RoundedCornerShape(12.dp),
                                     modifier = Modifier.size(48.dp)
                                 ) {
-                                    Icon(
-                                        Icons.Default.LocationOn,
-                                        contentDescription = null,
-                                        modifier = Modifier.padding(12.dp),
-                                        tint = MaterialTheme.colorScheme.primary
-                                    )
+                                    Icon(Icons.Default.LocationOn, null, modifier = Modifier.padding(12.dp), tint = MaterialTheme.colorScheme.primary)
                                 }
                                 Spacer(modifier = Modifier.width(16.dp))
                                 Column(modifier = Modifier.weight(1f)) {
@@ -165,21 +168,14 @@ fun MapScreen() {
                 } else {
                     LazyColumn(modifier = Modifier.fillMaxSize()) {
                         items(helplines) { helpline ->
-                            Row(
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .padding(vertical = 12.dp),
-                                verticalAlignment = Alignment.CenterVertically
-                            ) {
-                                Icon(Icons.Default.Phone, contentDescription = null, tint = MaterialTheme.colorScheme.primary)
+                            Row(modifier = Modifier.fillMaxWidth().padding(vertical = 12.dp), verticalAlignment = Alignment.CenterVertically) {
+                                Icon(Icons.Default.Phone, null, tint = MaterialTheme.colorScheme.primary)
                                 Spacer(modifier = Modifier.width(16.dp))
                                 Column(modifier = Modifier.weight(1f)) {
                                     Text(helpline.name, fontWeight = FontWeight.Bold)
                                     Text(helpline.number, color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.ExtraBold)
                                 }
-                                Button(onClick = { /* Call logic */ }, shape = RoundedCornerShape(12.dp)) {
-                                    Text("Call")
-                                }
+                                Button(onClick = { /* Call */ }, shape = RoundedCornerShape(12.dp)) { Text("Call") }
                             }
                             Divider(color = Color.LightGray.copy(alpha = 0.5f))
                         }
@@ -188,4 +184,62 @@ fun MapScreen() {
             }
         }
     }
+}
+
+suspend fun fetchOSMNearbyPlaces(
+    client: OkHttpClient,
+    gson: Gson,
+    lat: Double,
+    lng: Double
+): List<SafePlace> = withContext(Dispatchers.IO) {
+    val places = mutableListOf<SafePlace>()
+    try {
+        // Overpass API Query for OSM
+        val query = """
+            [out:json][timeout:25];
+            (
+              node["amenity"="police"](around:5000,$lat,$lng);
+              node["amenity"="hospital"](around:5000,$lat,$lng);
+              node["amenity"="place_of_worship"](around:5000,$lat,$lng);
+              node["tourism"="hostel"](around:5000,$lat,$lng);
+            );
+            out body;
+        """.trimIndent()
+
+        val url = "https://overpass-api.de/api/interpreter?data=" + URLEncoder.encode(query, "UTF-8")
+        val request = Request.Builder().url(url).build()
+        
+        client.newCall(request).execute().use { response ->
+            if (response.isSuccessful) {
+                val body = response.body?.string() ?: ""
+                val jsonResponse = gson.fromJson(body, JsonObject::class.java)
+                val elements = jsonResponse.getAsJsonArray("elements")
+                
+                elements.forEach { element ->
+                    val obj = element.asJsonObject
+                    val tags = obj.getAsJsonObject("tags")
+                    val name = tags.get("name")?.asString ?: "Unnamed Safe Place"
+                    val pLat = obj.get("lat").asDouble
+                    val pLng = obj.get("lon").asDouble
+                    
+                    val type = when {
+                        tags.has("amenity") && tags.get("amenity").asString == "police" -> "Police"
+                        tags.has("amenity") && tags.get("amenity").asString == "hospital" -> "Hospital"
+                        tags.has("amenity") && tags.get("amenity").asString == "place_of_worship" -> "Worship"
+                        tags.has("tourism") && tags.get("tourism").asString == "hostel" -> "Hostel"
+                        else -> "Safe Zone"
+                    }
+
+                    val resultsDist = FloatArray(1)
+                    Location.distanceBetween(lat, lng, pLat, pLng, resultsDist)
+                    val distKm = (resultsDist[0] / 100).roundToInt() / 10.0
+                    
+                    places.add(SafePlace(name, type, LatLng(pLat, pLng), "$distKm km"))
+                }
+            }
+        }
+    } catch (e: Exception) {
+        Log.e("MapScreen", "OSM Error: ${e.message}")
+    }
+    return@withContext places.distinctBy { it.name }.sortedBy { it.distance }
 }

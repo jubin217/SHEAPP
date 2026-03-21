@@ -19,6 +19,7 @@ A. Real-Time SOS System
 B. Automatic Evidence Capture (Zero-Touch)
    - Technology: Android CameraX API (Core, Video, and Lifecycle libraries).
    - Logic: Upon SOS trigger, the app invokes 'takePhoto()' and 'startSilentRecording()' without displaying a camera preview.
+   - Persistence: The recording continues in the background until the user manually cancels the emergency in the app.
    - Storage:
      * Photos: High-resolution JPEGs saved in 'Pictures/SHE-App-Emergency/'.
      * Videos: MP4 files with audio saved in 'Movies/SHE-App-Emergency/'.
@@ -33,32 +34,44 @@ C. Community Nearby Alerts
      4. If the distance is < 5000 meters, it triggers a 'NotificationCompat' alert.
    - Rescue Navigation: Tapping the alert triggers a 'google.navigation' Intent that opens the Google Maps app set to the victim's location.
 
-D. Multi-Layer Risk Zone Alerts
+D. Hardware Trigger Integration (ESP32)
+   - Technology: Bluetooth Low Energy (BLE) + Android Foreground Service.
+   - Implementation:
+     1. ESP32 acts as a BLE Server named 'SHE_SAFE_BUTTON'.
+     2. The Android App runs 'HardwareTriggerService' as a Foreground Service, ensuring it stays active even if the app is closed or the phone is locked.
+     3. When the ESP32 Boot button is pressed, it sends a notify signal ("SOS_TRIGGERED") to the phone.
+     4. The app receives this signal and automatically:
+        - Launches the SHE App to the foreground.
+        - Triggers the complete SOS protocol (SMS, Logging, Evidence).
+        - Changes the system notification to a persistent red "EMERGENCY ACTIVATED" alert.
+
+E. Multi-Layer Risk Zone Alerts
    - Method 2 (Heatmap Algorithm): 
      1. App scans 'emergency_history' for events within the last 30 days.
-     2. It counts how many SOS events occurred within a 200m radius of the user's current spot.
-     3. If count >= 3, it triggers a "High Risk Zone" alert.
+     2. It counts how many SOS events from DISTINCT users occurred within a 200m radius of the user's current spot.
+     3. If unique users >= 3, it triggers a "High Risk Zone" alert.
    - Method 3 (Admin Defined): 
      1. Monitors a 'risk_zones' collection where an administrator can manually set Lat/Lng, Radius, and Reason.
      2. Triggers a specialized alert if the user enters these pre-defined zones.
 
-E. Safe-Zone Mapping
-   - Technology: Google Maps SDK for Android + FusedLocationProvider.
-   - Implementation: Automatically zooms to user location. Displays nearby Police Stations, Churches, and Hostels with dynamic markers. Distance is calculated in real-time and displayed in kilometers.
+F. Safe-Zone Mapping (OpenStreetMap Powered)
+   - Technology: Overpass API (OSM) + Google Maps SDK.
+   - Logic: To avoid Google billing, the app queries the free Overpass API for nearby 'amenity=police', 'hospital', 'place_of_worship', and 'hostel' tags.
+   - UI: Real-world results are displayed as color-coded markers on a Google Maps interface with real-time distance calculations.
 
-F. AI Calming Companion (Context-Aware)
+G. AI Calming Companion (Context-Aware)
    - Technology: Hugging Face Inference API (Model: zai-org/GLM-5:novita).
    - Execution Logic:
      1. Prompt Engineering: Every user message is wrapped in a "System Instruction" that includes the user's real name, current SOS status, and the number of emergency contacts they have.
-     2. Network: Uses 'OkHttp' to send a POST request to 'https://router.huggingface.co/v1/chat/completions'.
-     3. State Awareness: If SOS is active, the bot prioritizes safety instructions and reassurance over general conversation.
+     2. State Awareness: If SOS is active, the bot prioritizes safety instructions and reassurance ("I know SOS is active—stay with me, help is coming.").
 
 3. TECHNICAL STACK & LIBRARIES
 ----------------------------
-- UI Framework: Jetpack Compose (Declarative UI)
+- UI Framework: Jetpack Compose
 - Backend: Firebase (Auth, Firestore, Messaging)
 - AI Model: GLM-5 (zai-org) via Hugging Face Router
 - Location Services: Google Play Services (Maps, Location)
+- Hardware: ESP32 (BLE Server)
 - Media: Android CameraX
 - Networking: OkHttp (REST), Gson (JSON Parsing)
 - Architecture: MVVM (Model-View-ViewModel)
@@ -67,34 +80,24 @@ F. AI Calming Companion (Context-Aware)
 -------------------------
 
 A. MainActivity.kt
-   - Global Navigation Controller.
-   - Permission Handler: Requests Camera, Location, SMS, and Microphone access.
-   - Deep Link Handler: Processes Notification clicks to launch Google Maps navigation.
+   - Role: Global Navigation Controller and Intent Handler.
+   - Algorithm: Processes deep-link coordinates from notifications to trigger external navigation.
 
-B. EmergencyViewModel.kt
-   - The Central Logic Controller.
-   - Functions:
-     * 'triggerEmergency()': Orchestrates SMS, Database, and Counter tasks.
-     * 'checkUserInHeatmapRiskZone()': Implementation of the 3-event/200m/30day algorithm.
-     * 'startNearbyEmergencyListener()': Real-time monitoring of global SOS events.
+B. HardwareTriggerService.kt
+   - Role: Background Lifecycle Service for BLE.
+   - Function: Manages persistent connection to ESP32 and executes emergency tasks without UI interaction.
 
-C. CalmingBotDialog.kt
-   - AI Interaction UI.
-   - 'fetchAIResponse()': Asynchronous function that builds the context-aware prompt and communicates with Hugging Face servers.
+C. EmergencyViewModel.kt
+   - Role: Central Logic Engine.
+   - Algorithm: Implementation of the 3-User Heatmap Cluster logic and nearby alert proximity checks.
 
-D. MapScreen.kt
-   - Google Maps implementation.
-   - Uses 'rememberCameraPositionState' for smooth camera animations and 'LaunchedEffect' for automatic location fetching.
+D. CalmingBotDialog.kt
+   - Role: AI Chat Interface.
+   - Execution: Communicates with Hugging Face using asynchronous coroutines and context-aware system prompts.
 
-E. CameraHelper.kt
-   - Low-level CameraX implementation.
-   - Binds camera lifecycle to the app's state to allow silent background recording.
-
-5. INSTALLATION & SETUP
-----------------------
-1. API Keys: Requires Google Maps API Key (Manifest) and Hugging Face Token (Bot Dialog).
-2. Firebase: Requires 'google-services.json' in the 'app/' folder.
-3. Permissions: Requires user approval for Fine Location, Camera, Audio, and SMS.
+E. MapScreen.kt
+   - Role: Safety Visualization.
+   - Execution: Queries Overpass API (OSM) and renders dynamic markers using the Google Maps Compose library.
 
 ==========================================================
 END OF DOCUMENTATION

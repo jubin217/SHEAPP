@@ -105,6 +105,14 @@
     <string msgid="6610465462668679431" name="not_selected">"தேர்ந்தெடுக்கப்படவில்லை"</string>
     <string msgid="875452955155264703" name="off">"முடக்கப்பட்டுள்ளது"</string>
     <string msgid="8655164131929253426" name="on">"இயக்கப்பட்டுள்ளது"</string>
+    <string name="places_autocomplete_clear_button">தேடலை அழி</string>
+    <string name="places_autocomplete_label">இடத்தைத் தேர்ந்தெடுத்தல்</string>
+    <string name="places_autocomplete_no_results_for_query">%1$s தொடர்பான முடிவுகள் எதுவுமில்லை</string>
+    <string name="places_autocomplete_search_hint">இடத்தைத் தேடுக</string>
+    <string name="places_cancel">ரத்துசெய்</string>
+    <string name="places_powered_by_google">வழங்குவது Google</string>
+    <string name="places_search_error">தேடல் முடிவுகளை ஏற்ற முடியவில்லை.</string>
+    <string name="places_try_again">மீண்டும் முயல்க</string>
     <string msgid="5941395253238309765" name="range_end">"வரம்பு முடிவு"</string>
     <string msgid="7097486360902471446" name="range_start">"வரம்பு தொடக்கம்"</string>
     <string msgid="6420018528474762666" name="search_bar_search">"தேடலாம்"</string>

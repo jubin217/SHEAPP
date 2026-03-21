@@ -105,6 +105,14 @@
     <string msgid="6610465462668679431" name="not_selected">"غیر منتخب کردہ"</string>
     <string msgid="875452955155264703" name="off">"آف ہے"</string>
     <string msgid="8655164131929253426" name="on">"آن ہے"</string>
+    <string name="places_autocomplete_clear_button">تلاش صاف کریں</string>
+    <string name="places_autocomplete_label">جگہ منتخب کریں</string>
+    <string name="places_autocomplete_no_results_for_query">%1$s کیلئے کوئی نتیجہ نہیں ہے</string>
+    <string name="places_autocomplete_search_hint">مقام تلاش کریں</string>
+    <string name="places_cancel">منسوخ کریں</string>
+    <string name="places_powered_by_google">‏Google کے ذریعے تقویت یافتہ</string>
+    <string name="places_search_error">تلاش کے نتائج لوڈ نہیں کر سکتے۔</string>
+    <string name="places_try_again">دوبارہ کوشش کریں</string>
     <string msgid="5941395253238309765" name="range_end">"رینج کا اختتام"</string>
     <string msgid="7097486360902471446" name="range_start">"رینج کی شروعات"</string>
     <string msgid="6420018528474762666" name="search_bar_search">"تلاش کریں"</string>

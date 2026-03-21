@@ -105,6 +105,14 @@
     <string msgid="6610465462668679431" name="not_selected">"No seleccionat"</string>
     <string msgid="875452955155264703" name="off">"Desactivat"</string>
     <string msgid="8655164131929253426" name="on">"Activat"</string>
+    <string name="places_autocomplete_clear_button">Esborra la cerca</string>
+    <string name="places_autocomplete_label">Tria un lloc</string>
+    <string name="places_autocomplete_no_results_for_query">No s\'ha trobat cap resultat per a %1$s</string>
+    <string name="places_autocomplete_search_hint">Cerca un lloc</string>
+    <string name="places_cancel">Cancel·la</string>
+    <string name="places_powered_by_google">Amb la tecnologia de Google</string>
+    <string name="places_search_error">No es poden carregar els resultats de la cerca.</string>
+    <string name="places_try_again">Torna-ho a provar</string>
     <string msgid="5941395253238309765" name="range_end">"Fi de l\'interval"</string>
     <string msgid="7097486360902471446" name="range_start">"Inici de l\'interval"</string>
     <string msgid="6420018528474762666" name="search_bar_search">"Cerca"</string>

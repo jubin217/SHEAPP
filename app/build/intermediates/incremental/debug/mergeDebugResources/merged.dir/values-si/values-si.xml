@@ -105,6 +105,14 @@
     <string msgid="6610465462668679431" name="not_selected">"තෝරා නැත"</string>
     <string msgid="875452955155264703" name="off">"ක්‍රියාවිරහිතයි"</string>
     <string msgid="8655164131929253426" name="on">"ක්‍රියාත්මකයි"</string>
+    <string name="places_autocomplete_clear_button">සෙවීම හිස් කරන්න</string>
+    <string name="places_autocomplete_label">තැනක් තෝරා ගන්න</string>
+    <string name="places_autocomplete_no_results_for_query">%1$s සඳහා ප්‍රතිඵල නැත</string>
+    <string name="places_autocomplete_search_hint">ස්ථානයක් සොයන්න</string>
+    <string name="places_cancel">අවලංගු කරන්න</string>
+    <string name="places_powered_by_google">Google වෙතින් බල ගැන්වූ</string>
+    <string name="places_search_error">සෙවීම් ප්‍රතිඵල පූරණ කළ නොහැක.</string>
+    <string name="places_try_again">නැවත උත්සාහ කරන්න</string>
     <string msgid="5941395253238309765" name="range_end">"පරාස අන්තය"</string>
     <string msgid="7097486360902471446" name="range_start">"පරාස ආරම්භය"</string>
     <string msgid="6420018528474762666" name="search_bar_search">"සෙවීම"</string>

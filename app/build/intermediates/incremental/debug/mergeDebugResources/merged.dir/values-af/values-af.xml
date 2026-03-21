@@ -105,6 +105,14 @@
     <string msgid="6610465462668679431" name="not_selected">"Nie gekies nie"</string>
     <string msgid="875452955155264703" name="off">"Af"</string>
     <string msgid="8655164131929253426" name="on">"Aan"</string>
+    <string name="places_autocomplete_clear_button">Vee soektog uit</string>
+    <string name="places_autocomplete_label">Kies \'n plek</string>
+    <string name="places_autocomplete_no_results_for_query">Geen resultate vir %1$s nie</string>
+    <string name="places_autocomplete_search_hint">Soek ’n plek</string>
+    <string name="places_cancel">Kanselleer</string>
+    <string name="places_powered_by_google">Aangedryf deur Google</string>
+    <string name="places_search_error">Kan nie soekresultate laai nie.</string>
+    <string name="places_try_again">Probeer weer</string>
     <string msgid="5941395253238309765" name="range_end">"Eindgrens"</string>
     <string msgid="7097486360902471446" name="range_start">"Begingrens"</string>
     <string msgid="6420018528474762666" name="search_bar_search">"Soek"</string>

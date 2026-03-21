@@ -105,6 +105,14 @@
     <string msgid="6610465462668679431" name="not_selected">"Ayikhethiwe"</string>
     <string msgid="875452955155264703" name="off">"Valiwe"</string>
     <string msgid="8655164131929253426" name="on">"Vuliwe"</string>
+    <string name="places_autocomplete_clear_button">Sula usesho</string>
+    <string name="places_autocomplete_label">Khetha indawo</string>
+    <string name="places_autocomplete_no_results_for_query">Ayikho imiphumela ye-%1$s</string>
+    <string name="places_autocomplete_search_hint">Search a place</string>
+    <string name="places_cancel">Khansela</string>
+    <string name="places_powered_by_google">Ixhaswe ngabakwa-Google</string>
+    <string name="places_search_error">Ayikwazi ukulayisha imiphumela yosesho.</string>
+    <string name="places_try_again">Zama futhi</string>
     <string msgid="5941395253238309765" name="range_end">"Umkhawulo wobubanzi"</string>
     <string msgid="7097486360902471446" name="range_start">"Ukuqala kobubanzi"</string>
     <string msgid="6420018528474762666" name="search_bar_search">"Sesha"</string>

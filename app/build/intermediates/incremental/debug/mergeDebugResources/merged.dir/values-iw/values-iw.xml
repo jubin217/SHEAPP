@@ -105,6 +105,14 @@
     <string msgid="6610465462668679431" name="not_selected">"לא נבחר"</string>
     <string msgid="875452955155264703" name="off">"כבוי"</string>
     <string msgid="8655164131929253426" name="on">"פועל"</string>
+    <string name="places_autocomplete_clear_button">חיפוש חדש</string>
+    <string name="places_autocomplete_label">בחירת מקום</string>
+    <string name="places_autocomplete_no_results_for_query">לא נמצאו תוצאות עבור %1$s</string>
+    <string name="places_autocomplete_search_hint">חיפוש מקום</string>
+    <string name="places_cancel">ביטול</string>
+    <string name="places_powered_by_google">‏מופעל על ידי Google</string>
+    <string name="places_search_error">לא הצלחנו לטעון את תוצאות החיפוש.</string>
+    <string name="places_try_again">ניסיון חוזר</string>
     <string msgid="5941395253238309765" name="range_end">"סוף הטווח"</string>
     <string msgid="7097486360902471446" name="range_start">"תחילת הטווח"</string>
     <string msgid="6420018528474762666" name="search_bar_search">"חיפוש"</string>

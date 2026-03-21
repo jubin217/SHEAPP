@@ -14,6 +14,7 @@ import android.widget.Toast
 import androidx.core.app.NotificationCompat
 import androidx.lifecycle.ViewModel
 import com.google.android.gms.location.LocationServices
+import com.google.android.gms.location.Priority
 import com.google.firebase.auth.FirebaseAuth
 import com.google.firebase.firestore.FieldValue
 import com.google.firebase.firestore.ListenerRegistration
@@ -24,6 +25,7 @@ import com.jubin.womensafety.model.EmergencyContact
 import com.jubin.womensafety.model.User
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.tasks.await
 import java.text.SimpleDateFormat
 import java.util.*
 
@@ -40,9 +42,11 @@ class EmergencyViewModel : ViewModel() {
     private var emergencyListener: ListenerRegistration? = null
     private var riskZoneListener: ListenerRegistration? = null
     private var adminRiskListener: ListenerRegistration? = null
+    private var ownEmergencyListener: ListenerRegistration? = null
 
     init {
         fetchContacts()
+        fetchEmergencyStatus()
     }
 
     private fun fetchContacts() {
@@ -53,6 +57,15 @@ class EmergencyViewModel : ViewModel() {
                     val user = snapshot.toObject(User::class.java)
                     _contacts.value = user?.emergencyContacts ?: emptyList()
                 }
+            }
+    }
+
+    private fun fetchEmergencyStatus() {
+        val uid = auth.currentUser?.uid ?: return
+        ownEmergencyListener?.remove()
+        ownEmergencyListener = db.collection("active_emergencies").document(uid)
+            .addSnapshotListener { snapshot, _ ->
+                _isEmergencyActive.value = snapshot != null && snapshot.exists()
             }
     }
 
@@ -85,7 +98,6 @@ class EmergencyViewModel : ViewModel() {
         adminRiskListener = db.collection("risk_zones")
             .addSnapshotListener { snapshots, e ->
                 if (e != null || snapshots == null) return@addSnapshotListener
-                
                 val zones = snapshots.documents.mapNotNull { it.data }
                 checkUserInAdminRiskZone(context, zones)
             }
@@ -132,7 +144,7 @@ class EmergencyViewModel : ViewModel() {
     @SuppressLint("MissingPermission")
     private fun checkUserInHeatmapRiskZone(context: Context, history: List<Map<String, Any>>) {
         val fusedLocationClient = LocationServices.getFusedLocationProviderClient(context)
-        fusedLocationClient.lastLocation.addOnSuccessListener { myLocation ->
+        fusedLocationClient.getCurrentLocation(Priority.PRIORITY_HIGH_ACCURACY, null).addOnSuccessListener { myLocation ->
             if (myLocation != null) {
                 for (record in history) {
                     val lat = record["lat"] as? Double ?: continue
@@ -142,16 +154,16 @@ class EmergencyViewModel : ViewModel() {
                     Location.distanceBetween(myLocation.latitude, myLocation.longitude, lat, lng, myDistResults)
                     
                     if (myDistResults[0] < 200) {
-                        val nearbyCount = history.count { other ->
-                            val oLat = other["lat"] as? Double ?: return@count false
-                            val oLng = other["lng"] as? Double ?: return@count false
+                        val distinctUsersNearby = history.filter { other ->
+                            val oLat = other["lat"] as? Double ?: return@filter false
+                            val oLng = other["lng"] as? Double ?: return@filter false
                             val distResults = FloatArray(1)
                             Location.distanceBetween(lat, lng, oLat, oLng, distResults)
                             distResults[0] < 200
-                        }
+                        }.map { it["uid"] as? String }.distinct()
 
-                        if (nearbyCount >= 3) {
-                            sendRiskNotification(context, "⚠️ High Risk Zone", "You've entered an area with multiple recent emergencies. Please stay alert.")
+                        if (distinctUsersNearby.size >= 3) {
+                            sendRiskNotification(context, "⚠️ High Risk Zone", "This area has seen multiple emergency reports recently. Stay alert.")
                             break
                         }
                     }
@@ -229,8 +241,6 @@ class EmergencyViewModel : ViewModel() {
 
     fun addContact(name: String, phone: String) {
         val uid = auth.currentUser?.uid ?: return
-        
-        // Generate ISO 8601 timestamp
         val sdf = SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'", Locale.US)
         sdf.timeZone = TimeZone.getTimeZone("UTC")
         val timestamp = sdf.format(Date())
@@ -253,26 +263,21 @@ class EmergencyViewModel : ViewModel() {
 
     fun deleteContact(contact: EmergencyContact) {
         val uid = auth.currentUser?.uid ?: return
-        
-        // Generate ISO 8601 timestamp
         val sdf = SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'", Locale.US)
         sdf.timeZone = TimeZone.getTimeZone("UTC")
         val timestamp = sdf.format(Date())
 
-        // To delete from an array in Firestore, the object must match exactly.
-        // We'll fetch the document, find the matching contact, and then remove it.
         db.collection("users").document(uid).get().addOnSuccessListener { snapshot ->
             if (snapshot.exists()) {
-                val contacts = snapshot.get("emergencyContacts") as? List<Map<String, Any>> ?: return@addOnSuccessListener
-                val contactToRemove = contacts.find { 
-                    it["phone"] == contact.phone && it["name"] == contact.name 
-                }
-                
-                if (contactToRemove != null) {
-                    db.collection("users").document(uid).update(
-                        "emergencyContacts", FieldValue.arrayRemove(contactToRemove),
-                        "updatedAt", timestamp
-                    )
+                val contacts = snapshot.get("emergencyContacts") as? List<Map<String, Any>>
+                if (contacts != null) {
+                    val contactToRemove = contacts.find { it["phone"] == contact.phone && it["name"] == contact.name }
+                    if (contactToRemove != null) {
+                        db.collection("users").document(uid).update(
+                            "emergencyContacts", FieldValue.arrayRemove(contactToRemove),
+                            "updatedAt", timestamp
+                        )
+                    }
                 }
             }
         }
@@ -281,7 +286,6 @@ class EmergencyViewModel : ViewModel() {
     @SuppressLint("MissingPermission")
     fun triggerEmergency(context: Context) {
         if (_isEmergencyActive.value) return
-        _isEmergencyActive.value = true
         
         val uid = auth.currentUser?.uid ?: return
         val timestampStr = SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'", Locale.US).apply { 
@@ -296,9 +300,7 @@ class EmergencyViewModel : ViewModel() {
         val fusedLocationClient = LocationServices.getFusedLocationProviderClient(context)
         fusedLocationClient.lastLocation.addOnSuccessListener { location ->
             if (location != null) {
-                val locationMsg = "EMERGENCY! I need help. My location: https://www.google.com/maps?q=${location.latitude},${location.longitude}"
-                sendSmsToContacts(context, locationMsg)
-                
+                val mapsUrl = "https://www.google.com/maps?q=${location.latitude},${location.longitude}"
                 val alert = hashMapOf(
                     "uid" to uid,
                     "lat" to location.latitude,
@@ -306,32 +308,28 @@ class EmergencyViewModel : ViewModel() {
                     "timestamp" to System.currentTimeMillis()
                 )
                 
-                // Add to both current and history
                 db.collection("active_emergencies").document(uid).set(alert)
                 db.collection("emergency_history").add(alert)
                 
+                db.collection("users").document(uid).get().addOnSuccessListener { snapshot ->
+                    @Suppress("UNCHECKED_CAST")
+                    val contactsList = snapshot.get("emergencyContacts") as? List<Map<String, Any>>
+                    if (contactsList != null) {
+                        val smsManager = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) context.getSystemService(SmsManager::class.java) else SmsManager.getDefault()
+                        contactsList.forEach { contact ->
+                            val phone = contact["phone"] as? String
+                            if (!phone.isNullOrEmpty()) {
+                                smsManager.sendTextMessage(phone, null, "SHE App EMERGENCY! Help me at: $mapsUrl", null, null)
+                            }
+                        }
+                    }
+                }
                 Toast.makeText(context, "SOS Sent!", Toast.LENGTH_LONG).show()
             }
         }
     }
 
-    private fun sendSmsToContacts(context: Context, message: String) {
-        val smsManager: SmsManager = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-            context.getSystemService(SmsManager::class.java)
-        } else {
-            @Suppress("DEPRECATION")
-            SmsManager.getDefault()
-        }
-
-        _contacts.value.forEach { contact ->
-            try {
-                smsManager.sendTextMessage(contact.phone, null, message, null, null)
-            } catch (e: Exception) { e.printStackTrace() }
-        }
-    }
-
     fun deactivateEmergency() {
-        _isEmergencyActive.value = false
         val uid = auth.currentUser?.uid ?: return
         db.collection("active_emergencies").document(uid).delete()
     }
@@ -342,7 +340,18 @@ class EmergencyViewModel : ViewModel() {
         fusedLocationClient.lastLocation.addOnSuccessListener { location ->
             if (location != null) {
                 val msg = "My updated location: https://www.google.com/maps?q=${location.latitude},${location.longitude}"
-                sendSmsToContacts(context, msg)
+                val uid = auth.currentUser?.uid ?: return@addOnSuccessListener
+                db.collection("users").document(uid).get().addOnSuccessListener { snapshot ->
+                    @Suppress("UNCHECKED_CAST")
+                    val contactsList = snapshot.get("emergencyContacts") as? List<Map<String, Any>>
+                    if (contactsList != null) {
+                        val smsManager = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) context.getSystemService(SmsManager::class.java) else SmsManager.getDefault()
+                        contactsList.forEach { contact ->
+                            val phone = contact["phone"] as? String
+                            if (!phone.isNullOrEmpty()) smsManager.sendTextMessage(phone, null, msg, null, null)
+                        }
+                    }
+                }
                 Toast.makeText(context, "Location shared", Toast.LENGTH_SHORT).show()
             }
         }
@@ -353,5 +362,6 @@ class EmergencyViewModel : ViewModel() {
         emergencyListener?.remove()
         riskZoneListener?.remove()
         adminRiskListener?.remove()
+        ownEmergencyListener?.remove()
     }
 }

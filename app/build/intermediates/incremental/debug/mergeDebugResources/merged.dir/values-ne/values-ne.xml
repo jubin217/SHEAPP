@@ -105,6 +105,14 @@
     <string msgid="6610465462668679431" name="not_selected">"चयन गरिएको छैन"</string>
     <string msgid="875452955155264703" name="off">"अफ छ"</string>
     <string msgid="8655164131929253426" name="on">"अन छ"</string>
+    <string name="places_autocomplete_clear_button">खोज खाली गर्नुहोस्</string>
+    <string name="places_autocomplete_label">कुनै ठाँउ छान्नुहोस्</string>
+    <string name="places_autocomplete_no_results_for_query">%1$s को कुनै पनि परिणाम छैन</string>
+    <string name="places_autocomplete_search_hint">ठाउँ खोज्नुहोस्</string>
+    <string name="places_cancel">रद्द गर्नुहोस्‌</string>
+    <string name="places_powered_by_google">Google द्वारा सञ्चालित</string>
+    <string name="places_search_error">खोज परिणाम लोड गर्न सकिएन।</string>
+    <string name="places_try_again">फेरि प्रयास गर्नु…</string>
     <string msgid="5941395253238309765" name="range_end">"दायराको अन्तिम बिन्दु"</string>
     <string msgid="7097486360902471446" name="range_start">"दायराको सुरुवात बिन्दु"</string>
     <string msgid="6420018528474762666" name="search_bar_search">"खोज्नुहोस्"</string>

@@ -105,6 +105,14 @@
     <string msgid="6610465462668679431" name="not_selected">"Nije odabrano"</string>
     <string msgid="875452955155264703" name="off">"Isključeno"</string>
     <string msgid="8655164131929253426" name="on">"Uključeno"</string>
+    <string name="places_autocomplete_clear_button">Isprazni pretraživanje</string>
+    <string name="places_autocomplete_label">Odabir mjesta</string>
+    <string name="places_autocomplete_no_results_for_query">Nema rezultata za upit: %1$s</string>
+    <string name="places_autocomplete_search_hint">Traženje mjesta</string>
+    <string name="places_cancel">Odustani</string>
+    <string name="places_powered_by_google">Pokreće Google</string>
+    <string name="places_search_error">Rezultati pretraživanja ne mogu se učitati.</string>
+    <string name="places_try_again">Pokušaj ponovno</string>
     <string msgid="5941395253238309765" name="range_end">"Kraj raspona"</string>
     <string msgid="7097486360902471446" name="range_start">"Početak raspona"</string>
     <string msgid="6420018528474762666" name="search_bar_search">"Pretraživanje"</string>

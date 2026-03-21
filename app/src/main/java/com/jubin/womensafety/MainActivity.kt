@@ -1,8 +1,12 @@
 package com.jubin.womensafety
 
 import android.Manifest
+import android.content.BroadcastReceiver
+import android.content.Context
 import android.content.Intent
+import android.content.IntentFilter
 import android.net.Uri
+import android.os.Build
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -11,20 +15,21 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
-import androidx.compose.runtime.Composable
-import androidx.compose.runtime.LaunchedEffect
-import androidx.compose.runtime.collectAsState
-import androidx.compose.runtime.getValue
+import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalLifecycleOwner
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
+import com.google.android.libraries.places.api.Places
+import com.jubin.womensafety.service.HardwareTriggerService
 import com.jubin.womensafety.ui.auth.LoginScreen
 import com.jubin.womensafety.ui.auth.SignupScreen
 import com.jubin.womensafety.ui.home.MainScreen
 import com.jubin.womensafety.ui.theme.WomenSafetyTheme
+import com.jubin.womensafety.utils.CameraHelper
 import com.jubin.womensafety.viewmodel.AuthViewModel
 import com.jubin.womensafety.viewmodel.EmergencyViewModel
 
@@ -32,6 +37,11 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         
+        // Initialize Places SDK
+        if (!Places.isInitialized()) {
+            Places.initialize(applicationContext, "AIzaSyCpLG6uDSW2W882_jjoX_nDgM-1mAfiYe8")
+        }
+
         handleIntent(intent)
 
         setContent {
@@ -70,6 +80,29 @@ fun AppNavigation() {
     val emergencyViewModel: EmergencyViewModel = viewModel()
     val currentUser by authViewModel.currentUser.collectAsState()
     val context = LocalContext.current
+    val lifecycleOwner = LocalLifecycleOwner.current
+    
+    val cameraHelper = remember { CameraHelper(context) }
+
+    // Receiver for hardware trigger
+    DisposableEffect(Unit) {
+        val receiver = object : BroadcastReceiver() {
+            override fun onReceive(context: Context?, intent: Intent?) {
+                if (intent?.action == "com.jubin.womensafety.TRIGGER_SOS") {
+                    emergencyViewModel.triggerEmergency(context!!)
+                    cameraHelper.takePhoto(lifecycleOwner)
+                    cameraHelper.startSilentRecording(lifecycleOwner)
+                }
+            }
+        }
+        val filter = IntentFilter("com.jubin.womensafety.TRIGGER_SOS")
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            context.registerReceiver(receiver, filter, Context.RECEIVER_NOT_EXPORTED)
+        } else {
+            context.registerReceiver(receiver, filter)
+        }
+        onDispose { context.unregisterReceiver(receiver) }
+    }
 
     val permissionLauncher = rememberLauncherForActivityResult(
         ActivityResultContracts.RequestMultiplePermissions()
@@ -78,6 +111,15 @@ fun AppNavigation() {
     LaunchedEffect(currentUser) {
         if (currentUser != null) {
             emergencyViewModel.startNearbyEmergencyListener(context)
+            
+            // Start the hardware background listener
+            val serviceIntent = Intent(context, HardwareTriggerService::class.java)
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                context.startForegroundService(serviceIntent)
+            } else {
+                context.startService(serviceIntent)
+            }
+
             permissionLauncher.launch(
                 arrayOf(
                     Manifest.permission.ACCESS_FINE_LOCATION,
@@ -85,7 +127,9 @@ fun AppNavigation() {
                     Manifest.permission.SEND_SMS,
                     Manifest.permission.POST_NOTIFICATIONS,
                     Manifest.permission.CAMERA,
-                    Manifest.permission.RECORD_AUDIO
+                    Manifest.permission.RECORD_AUDIO,
+                    Manifest.permission.BLUETOOTH_SCAN,
+                    Manifest.permission.BLUETOOTH_CONNECT
                 )
             )
         }
@@ -122,6 +166,8 @@ fun AppNavigation() {
                 authViewModel = authViewModel,
                 onLogout = {
                     authViewModel.logout()
+                    // Stop background protection on logout
+                    context.stopService(Intent(context, HardwareTriggerService::class.java))
                     navController.navigate("login") {
                         popUpTo("main") { inclusive = true }
                     }

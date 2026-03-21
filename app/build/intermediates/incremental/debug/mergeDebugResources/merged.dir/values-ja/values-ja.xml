@@ -105,6 +105,14 @@
     <string msgid="6610465462668679431" name="not_selected">"未選択"</string>
     <string msgid="875452955155264703" name="off">"オフ"</string>
     <string msgid="8655164131929253426" name="on">"オン"</string>
+    <string name="places_autocomplete_clear_button">検索をクリア</string>
+    <string name="places_autocomplete_label">場所を選択</string>
+    <string name="places_autocomplete_no_results_for_query">「%1$s」と一致する結果はありません</string>
+    <string name="places_autocomplete_search_hint">場所を検索</string>
+    <string name="places_cancel">キャンセル</string>
+    <string name="places_powered_by_google">Powered by Google</string>
+    <string name="places_search_error">検索結果を読み込めません。</string>
+    <string name="places_try_again">再試行</string>
     <string msgid="5941395253238309765" name="range_end">"範囲の末尾"</string>
     <string msgid="7097486360902471446" name="range_start">"範囲の先頭"</string>
     <string msgid="6420018528474762666" name="search_bar_search">"検索"</string>

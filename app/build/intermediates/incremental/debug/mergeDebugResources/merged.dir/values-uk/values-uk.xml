@@ -105,6 +105,14 @@
     <string msgid="6610465462668679431" name="not_selected">"Не вибрано"</string>
     <string msgid="875452955155264703" name="off">"Вимкнено"</string>
     <string msgid="8655164131929253426" name="on">"Увімкнено"</string>
+    <string name="places_autocomplete_clear_button">Очистити пошук</string>
+    <string name="places_autocomplete_label">Вибрати місце</string>
+    <string name="places_autocomplete_no_results_for_query">Немає результатів за запитом \"%1$s\"</string>
+    <string name="places_autocomplete_search_hint">Пошук місця</string>
+    <string name="places_cancel">Скасувати</string>
+    <string name="places_powered_by_google">Технологія Google</string>
+    <string name="places_search_error">Результати недоступні.</string>
+    <string name="places_try_again">Повторити</string>
     <string msgid="5941395253238309765" name="range_end">"Кінець діапазону"</string>
     <string msgid="7097486360902471446" name="range_start">"Початок діапазону"</string>
     <string msgid="6420018528474762666" name="search_bar_search">"Пошук"</string>

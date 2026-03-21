@@ -105,6 +105,14 @@
     <string msgid="6610465462668679431" name="not_selected">"Nie wybrano"</string>
     <string msgid="875452955155264703" name="off">"Wyłączono"</string>
     <string msgid="8655164131929253426" name="on">"Włączono"</string>
+    <string name="places_autocomplete_clear_button">Wyczyść wyszukiwanie</string>
+    <string name="places_autocomplete_label">Wybierz miejsce</string>
+    <string name="places_autocomplete_no_results_for_query">Brak wyników dla zapytania „%1$s”</string>
+    <string name="places_autocomplete_search_hint">Szukaj miejsca</string>
+    <string name="places_cancel">Anuluj</string>
+    <string name="places_powered_by_google">Technologia Google</string>
+    <string name="places_search_error">Nie można wczytać wyników wyszukiwania.</string>
+    <string name="places_try_again">Spróbuj ponownie</string>
     <string msgid="5941395253238309765" name="range_end">"Koniec zakresu"</string>
     <string msgid="7097486360902471446" name="range_start">"Początek zakresu"</string>
     <string msgid="6420018528474762666" name="search_bar_search">"Wyszukiwanie"</string>

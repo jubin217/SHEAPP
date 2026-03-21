@@ -105,6 +105,14 @@
     <string msgid="6610465462668679431" name="not_selected">"Nav atlasīts"</string>
     <string msgid="875452955155264703" name="off">"Izslēgts"</string>
     <string msgid="8655164131929253426" name="on">"Ieslēgts"</string>
+    <string name="places_autocomplete_clear_button">Notīrīt meklēšanas vaicājumu</string>
+    <string name="places_autocomplete_label">Vietas izvēle</string>
+    <string name="places_autocomplete_no_results_for_query">Nav rezultātu vaicājumam “%1$s”</string>
+    <string name="places_autocomplete_search_hint">Meklējiet vietu</string>
+    <string name="places_cancel">Atcelt</string>
+    <string name="places_powered_by_google">Darbību nodrošina Google</string>
+    <string name="places_search_error">Nevar ielādēt meklēšanas rezultātus.</string>
+    <string name="places_try_again">Mēģināt vēlreiz</string>
     <string msgid="5941395253238309765" name="range_end">"Diapazona beigas"</string>
     <string msgid="7097486360902471446" name="range_start">"Diapazona sākums"</string>
     <string msgid="6420018528474762666" name="search_bar_search">"Meklēšana"</string>
